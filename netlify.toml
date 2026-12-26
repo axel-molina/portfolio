@@ -4,6 +4,9 @@
 [build]
   command = "npm run build"
   framework = "#next"
+  # The remote CI publishes an empty deploy for this Next fork; ship via
+  # `netlify build && netlify deploy --prod` from local instead.
+  ignore = '[ "$CONTEXT" = "production" ]'
 
   [build.environment]
     NODE_VERSION = "24"
