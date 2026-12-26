@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Axel Molina — Portfolio 2027 / UX Blueprint</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --line: color-mix(in srgb, var(--border) 82%, transparent);
+      --soft: color-mix(in srgb, var(--muted) 64%, transparent);
+      --accent-soft: color-mix(in srgb, var(--primary) 13%, transparent);
+      --success-soft: color-mix(in srgb, var(--success) 13%, transparent);
+      --warning-soft: color-mix(in srgb, var(--warning) 14%, transparent);
+      --info-soft: color-mix(in srgb, var(--info) 13%, transparent);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--foreground);
+      font-family: var(--font-sans);
+      line-height: 1.5;
+      background: transparent;
+    }
+    button, a { font: inherit; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    h1, h2, h3, h4, p { margin: 0; }
+    h1, h2, h3 { letter-spacing: -0.035em; line-height: 1.08; }
+    h1 { max-width: 780px; font-size: clamp(2rem, 5vw, 4.4rem); }
+    h2 { font-size: clamp(1.45rem, 3vw, 2.35rem); }
+    h3 { font-size: 1.1rem; }
+    p { color: var(--muted-foreground); }
+    .blueprint { display: grid; gap: 24px; width: 100%; }
+    .intro { display: grid; gap: 16px; padding: 12px 0 4px; }
+    .eyebrow, .label, .tag, .status, .browser-url, .note, .step, .metric-label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .eyebrow { color: var(--primary); font-weight: 700; }
+    .intro p { max-width: 760px; font-size: 0.98rem; }
+    .status-row, .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+    .status, .tag {
+      display: inline-flex;
+      align-items: center;
+      width: fit-content;
+      padding: 5px 8px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--secondary);
+      color: var(--secondary-foreground);
+      letter-spacing: 0.035em;
+    }
+    .status.ready { background: var(--success-soft); color: var(--success); border-color: color-mix(in srgb, var(--success) 30%, transparent); }
+    .status.pending { background: var(--warning-soft); color: var(--warning); border-color: color-mix(in srgb, var(--warning) 30%, transparent); }
+    .status.validate { background: var(--info-soft); color: var(--info); border-color: color-mix(in srgb, var(--info) 30%, transparent); }
+    .jump-nav {
+      position: sticky;
+      top: 8px;
+      z-index: 10;
+      display: flex;
+      gap: 6px;
+      padding: 8px;
+      overflow-x: auto;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: color-mix(in srgb, var(--popover) 94%, transparent);
+      box-shadow: 0 8px 28px color-mix(in srgb, var(--foreground) 7%, transparent);
+    }
+    .jump-nav a { flex: 1 0 auto; padding: 8px 12px; border-radius: calc(var(--radius) - 3px); color: var(--muted-foreground); font-size: 0.78rem; text-align: center; }
+    .jump-nav a:hover, .jump-nav a:focus-visible { background: var(--accent); color: var(--accent-foreground); outline: none; }
+    .wire-section {
+      display: grid;
+      gap: 18px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--card);
+      scroll-margin-top: 76px;
+    }
+    .section-head { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(240px, 0.8fr); gap: 20px; align-items: end; }
+    .section-head > div { display: grid; gap: 8px; }
+    .section-head p { font-size: 0.85rem; }
+    .decision { padding: 12px; border-left: 2px solid var(--primary); background: var(--accent-soft); }
+    .decision strong { display: block; margin-bottom: 3px; font-size: 0.76rem; }
+    .decision span { color: var(--muted-foreground); font-size: 0.75rem; }
+    .browser { overflow: hidden; border: 1px solid var(--line); border-radius: calc(var(--radius) + 3px); background: var(--background); }
+    .browser-bar { display: flex; align-items: center; gap: 10px; min-height: 34px; padding: 7px 11px; border-bottom: 1px solid var(--line); background: var(--muted); }
+    .browser-dots { display: flex; gap: 4px; }
+    .browser-dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--muted-foreground); opacity: 0.55; }
+    .browser-url { color: var(--muted-foreground); letter-spacing: 0.02em; text-transform: none; }
+    .page { display: grid; gap: 20px; padding: clamp(14px, 2.4vw, 30px); }
+    .site-nav { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+    .brand { font-weight: 800; letter-spacing: -0.03em; }
+    .nav-links { display: flex; gap: 14px; color: var(--muted-foreground); font-size: 0.7rem; }
+    .button-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 8px 13px; border: 1px solid var(--line); border-radius: calc(var(--radius) - 2px); background: var(--secondary); color: var(--secondary-foreground); font-size: 0.72rem; font-weight: 700; }
+    .button.primary { border-color: var(--primary); background: var(--primary); color: var(--primary-foreground); }
+    .button.small { min-height: 30px; padding: 6px 10px; font-size: 0.65rem; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(240px, 0.85fr); gap: 24px; align-items: center; min-height: 410px; }
+    .hero-copy { display: grid; gap: 15px; align-content: center; }
+    .hero-copy h3 { max-width: 650px; font-size: clamp(2rem, 4.6vw, 4.25rem); }
+    .hero-copy .lead { max-width: 590px; font-size: 0.92rem; }
+    .hero-art { position: relative; min-height: 355px; overflow: hidden; border: 1px solid var(--line); border-radius: calc(var(--radius) + 8px); background: var(--accent-soft); }
+    .hero-art::before, .hero-art::after { content: ""; position: absolute; z-index: 1; border: 1px solid color-mix(in srgb, var(--primary) 25%, transparent); border-radius: 50%; pointer-events: none; }
+    .hero-art::before { inset: 12% 4%; }
+    .hero-art::after { inset: 23% 14%; }
+    .hero-art img { width: 100%; height: 355px; object-fit: contain; object-position: center 29%; }
+    .art-caption { position: absolute; right: 10px; bottom: 10px; z-index: 2; padding: 5px 7px; border-radius: 4px; background: var(--popover); color: var(--popover-foreground); font: 0.58rem var(--font-mono); }
+    .quick-stats { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); border-radius: var(--radius); }
+    .quick-stat { display: grid; gap: 2px; padding: 13px; }
+    .quick-stat + .quick-stat { border-left: 1px solid var(--line); }
+    .quick-stat strong { font-size: 1rem; }
+    .quick-stat span { color: var(--muted-foreground); font-size: 0.66rem; }
+    .proof-strip { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 11px 13px; border-radius: var(--radius); background: var(--muted); font: 0.64rem var(--font-mono); color: var(--muted-foreground); }
+    .content-block { display: grid; gap: 13px; padding-top: 8px; }
+    .block-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; }
+    .block-head > div { display: grid; gap: 5px; }
+    .block-head p { max-width: 550px; font-size: 0.75rem; }
+    .block-head h3 { font-size: 1.55rem; }
+    .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .project-card { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+    .project-media, .media-placeholder { display: grid; place-items: center; min-height: 130px; padding: 16px; border-bottom: 1px dashed var(--line); background: repeating-linear-gradient(-45deg, var(--soft), var(--soft) 7px, transparent 7px, transparent 14px); color: var(--muted-foreground); font: 0.62rem var(--font-mono); text-align: center; }
+    .project-body { display: grid; gap: 8px; padding: 13px; }
+    .project-body p { font-size: 0.7rem; }
+    .project-meta { display: flex; justify-content: space-between; gap: 8px; color: var(--muted-foreground); font: 0.6rem var(--font-mono); }
+    .ai-preview { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(200px, 0.65fr); gap: 18px; padding: 18px; border: 1px solid color-mix(in srgb, var(--primary) 26%, var(--line)); border-radius: var(--radius); background: var(--accent-soft); }
+    .ai-copy { display: grid; gap: 13px; align-content: center; }
+    .ai-copy p { font-size: 0.76rem; }
+    .ai-copy img { width: 100%; height: 245px; object-fit: contain; object-position: center 62%; border-radius: calc(var(--radius) - 2px); }
+    .mini-pipeline { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+    .mini-pipeline span { padding: 8px 3px; border: 1px solid var(--line); border-radius: 4px; background: var(--card); font: 0.53rem var(--font-mono); text-align: center; }
+    .mini-pipeline span.active { border-color: var(--primary); background: var(--primary); color: var(--primary-foreground); }
+    .timeline { display: grid; }
+    .timeline-item { display: grid; grid-template-columns: 120px 1fr auto; gap: 16px; padding: 13px 0; border-top: 1px solid var(--line); align-items: start; }
+    .timeline-item time { color: var(--muted-foreground); font: 0.62rem var(--font-mono); }
+    .timeline-item p { margin-top: 4px; font-size: 0.68rem; }
+    .timeline-item strong { font-size: 0.8rem; }
+    .triple-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .info-card { display: grid; gap: 8px; padding: 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+    .info-card p, .info-card li { font-size: 0.7rem; }
+    .info-card ul { margin: 0; padding-left: 16px; color: var(--muted-foreground); }
+    .contact-band { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px; border-radius: var(--radius); background: var(--primary); color: var(--primary-foreground); }
+    .contact-band p { color: inherit; opacity: 0.8; font-size: 0.72rem; }
+    .contact-band .button { flex: 0 0 auto; background: var(--background); color: var(--foreground); }
+    .note { color: var(--muted-foreground); line-height: 1.6; letter-spacing: 0.02em; text-transform: none; }
+    .case-hero { display: grid; gap: 14px; }
+    .case-hero h3 { max-width: 850px; font-size: clamp(2rem, 5vw, 4rem); }
+    .case-hero .lead { max-width: 740px; font-size: 0.86rem; }
+    .case-media { min-height: 270px; border: 1px dashed var(--line); border-radius: var(--radius); }
+    .metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .metric { display: grid; gap: 6px; padding: 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+    .metric strong { font-size: 1.2rem; }
+    .metric-label { color: var(--muted-foreground); letter-spacing: 0.02em; text-transform: none; }
+    .two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .architecture { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; gap: 9px; align-items: center; }
+    .arch-node { display: grid; gap: 7px; min-height: 100px; align-content: center; padding: 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); text-align: center; }
+    .arch-node span { color: var(--muted-foreground); font-size: 0.64rem; }
+    .arch-arrow { color: var(--primary); font-family: var(--font-mono); }
+    .gallery { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 9px; }
+    .gallery .media-placeholder { min-height: 150px; border: 1px dashed var(--line); border-radius: var(--radius); }
+    .workflow-hero { display: grid; grid-template-columns: 1fr 280px; gap: 22px; align-items: center; }
+    .workflow-hero > div { display: grid; gap: 13px; }
+    .workflow-hero h3 { font-size: clamp(1.8rem, 4vw, 3.25rem); }
+    .workflow-hero img { width: 100%; height: 280px; object-fit: contain; object-position: center 59%; border: 1px solid var(--line); border-radius: var(--radius); }
+    .workflow { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 5px; }
+    .step { display: grid; gap: 8px; align-content: start; min-height: 82px; padding: 9px 7px; border: 1px solid var(--line); border-radius: calc(var(--radius) - 2px); background: var(--card); color: var(--muted-foreground); letter-spacing: 0; text-transform: none; }
+    .step b { color: var(--foreground); font-size: 0.7rem; }
+    .step.active { border-color: var(--primary); background: var(--accent-soft); color: var(--primary); }
+    .step.active b { color: var(--primary); }
+    .step-number { font-size: 0.58rem; }
+    .stage-detail { display: grid; grid-template-columns: 0.75fr 1.25fr; gap: 14px; padding: 16px; border: 1px solid color-mix(in srgb, var(--primary) 30%, var(--line)); border-radius: var(--radius); background: var(--accent-soft); }
+    .stage-detail > div { display: grid; gap: 8px; align-content: start; }
+    .detail-list { display: grid; gap: 7px; }
+    .detail-row { display: grid; grid-template-columns: 105px 1fr; gap: 10px; padding: 9px; border-radius: calc(var(--radius) - 3px); background: var(--card); }
+    .detail-row strong { font-size: 0.66rem; }
+    .detail-row span { color: var(--muted-foreground); font-size: 0.66rem; }
+    .capability-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+    .capability { display: grid; gap: 9px; min-height: 125px; align-content: space-between; padding: 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+    .capability p { font-size: 0.66rem; }
+    .evidence-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 12px; }
+    .evidence-card { display: grid; gap: 10px; padding: 15px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+    .evidence-card p, .evidence-card li { font-size: 0.69rem; }
+    .evidence-card ul { margin: 0; padding-left: 17px; color: var(--muted-foreground); }
+    .inventory-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; }
+    .inventory-stat { padding: 14px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); }
+    .inventory-stat strong { display: block; font-size: 1.6rem; }
+    .inventory-stat span { color: var(--muted-foreground); font-size: 0.68rem; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+    table { width: 100%; min-width: 680px; border-collapse: collapse; background: var(--card); }
+    th, td { padding: 11px; border-bottom: 1px solid var(--line); text-align: left; font-size: 0.68rem; }
+    th { background: var(--muted); color: var(--muted-foreground); font: 0.6rem var(--font-mono); text-transform: uppercase; }
+    tr:last-child td { border-bottom: 0; }
+    .checklist { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .check { display: flex; gap: 9px; align-items: flex-start; padding: 11px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--muted-foreground); font-size: 0.68rem; }
+    .check::before { content: ""; flex: 0 0 auto; width: 11px; height: 11px; margin-top: 2px; border: 1px solid var(--warning); border-radius: 3px; background: var(--warning-soft); }
+    .next-step { display: flex; justify-content: space-between; gap: 20px; align-items: center; padding: 16px; border: 1px solid var(--primary); border-radius: var(--radius); background: var(--accent-soft); }
+    .next-step p { font-size: 0.74rem; }
+    @media (max-width: 760px) {
+      .section-head, .hero, .ai-preview, .workflow-hero, .stage-detail, .evidence-grid { grid-template-columns: 1fr; }
+      .hero { min-height: 0; }
+      .hero-art { min-height: 310px; }
+      .hero-art img { height: 310px; }
+      .nav-links { display: none; }
+      .projects-grid, .triple-grid, .two-col, .capability-grid { grid-template-columns: 1fr; }
+      .metrics, .inventory-stats { grid-template-columns: repeat(2, 1fr); }
+      .quick-stats { grid-template-columns: 1fr; }
+      .quick-stat + .quick-stat { border-left: 0; border-top: 1px solid var(--line); }
+      .timeline-item { grid-template-columns: 1fr; gap: 4px; }
+      .mini-pipeline { grid-template-columns: repeat(4, 1fr); }
+      .workflow { grid-template-columns: repeat(2, 1fr); }
+      .architecture { grid-template-columns: 1fr; }
+      .arch-arrow { transform: rotate(90deg); text-align: center; }
+      .gallery { grid-template-columns: 1fr; }
+      .contact-band, .next-step { align-items: flex-start; flex-direction: column; }
+      .workflow-hero img { height: 320px; }
+      .checklist { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <main class="blueprint">
+    <header class="intro">
+      <span class="eyebrow">Axel Molina · Portfolio 2027</span>
+      <h1>UX Blueprint / Wireframes v1</h1>
+      <p>Primera propuesta navegable de arquitectura y jerarquía. Usa datos verificados del CV, dos avatares reales y placeholders explícitos. No representa todavía el diseño visual final.</p>
+      <div class="status-row">
+        <span class="status ready">CV integrado</span>
+        <span class="status ready">2 avatares listos</span>
+        <span class="status ready">3 recorridos definidos</span>
+        <span class="status pending">Assets de proyectos pendientes</span>
+      </div>
+    </header>
+
+    <nav class="jump-nav" aria-label="Navegación del blueprint">
+      <a href="#home">01 · Home</a>
+      <a href="#project">02 · Caso de estudio</a>
+      <a href="#ai">03 · AI Workflow</a>
+      <a href="#inventory">04 · Inventario</a>
+    </nav>
+
+    <section class="wire-section" id="home">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">01 / Home</span>
+          <h2>Claridad para reclutadores, identidad para recordar</h2>
+          <p>Recorrido principal: perfil → prueba técnica → proyectos → diferencial IA → experiencia → contacto.</p>
+        </div>
+        <div class="decision">
+          <strong>Decisión UX</strong>
+          <span>El contenido esencial aparece antes de cualquier animación. El avatar aporta personalidad sin sustituir la información profesional.</span>
+        </div>
+      </div>
+
+      <div class="browser">
+        <div class="browser-bar">
+          <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="browser-url">[dominio pendiente] / es</span>
+        </div>
+        <div class="page">
+          <nav class="site-nav" aria-label="Navegación principal simulada">
+            <span class="brand">Axel Molina</span>
+            <div class="nav-links"><span>Proyectos</span><span>AI Workflow</span><span>Experiencia</span><span>Sobre mí</span></div>
+            <span class="button small primary">Descargar CV</span>
+          </nav>
+
+          <div class="hero">
+            <div class="hero-copy">
+              <span class="label">Full Stack Developer · AI-Augmented Engineering</span>
+              <h3>Construyo productos. Diseño mejores formas de crearlos.</h3>
+              <p class="lead">Más de cinco años desarrollando experiencias web con React, Next.js, TypeScript y .NET. Combino ingeniería de producto, IA y automatización para entregar software mantenible y de calidad.</p>
+              <div class="button-row"><span class="button primary">Explorar proyectos</span><span class="button">Descargar CV</span></div>
+              <div class="tags"><span class="tag">LinkedIn</span><span class="tag">GitHub</span><span class="tag">Buenos Aires, AR</span></div>
+            </div>
+            <div class="hero-art">
+              <img src="/Users/axelivanmolina/Documents/Documentos - MacBook Air de Axel/github/Portafolio2027/public/avatar/axel-chibi-cutout.png" alt="Avatar chibi de Axel saludando">
+              <span class="art-caption">AVATAR 01 / PARALLAX 2.5D</span>
+            </div>
+          </div>
+
+          <div class="quick-stats">
+            <div class="quick-stat"><strong>5+ años</strong><span>Experiencia en la industria</span></div>
+            <div class="quick-stat"><strong>Full Stack</strong><span>React, Next.js, TypeScript y .NET</span></div>
+            <div class="quick-stat"><strong>AI Workflow</strong><span>Agentes, skills, MCP y automatización</span></div>
+          </div>
+
+          <div class="proof-strip"><span>REACT / NEXT.JS</span><span>.NET / SQL SERVER</span><span>AWS / CI-CD</span><span>VITEST / TESTING</span><span>IA / AUTOMATIZACIÓN</span></div>
+
+          <div class="content-block">
+            <div class="block-head">
+              <div><span class="eyebrow">Proyectos seleccionados</span><h3>Productos, no solo capturas</h3><p>Cada tarjeta conduce a un caso de estudio con rol, arquitectura, decisiones, evidencia y enlaces.</p></div>
+              <span class="button small">Ver los cuatro</span>
+            </div>
+            <div class="projects-grid">
+              <article class="project-card">
+                <div class="project-media">MEDIA PENDIENTE / DISCNATIVEPRO</div>
+                <div class="project-body"><div class="project-meta"><span>DESTACADO · DESKTOP / IA</span><span>01</span></div><h3>DiscNativePro</h3><p>DJ open source multiplataforma con matching armónico asistido por IA y fallback offline.</p><div class="tags"><span class="tag">C++20</span><span class="tag">JUCE</span><span class="tag">GitHub Actions</span></div></div>
+              </article>
+              <article class="project-card">
+                <div class="project-media">MEDIA PENDIENTE / APRENDEGUITARRA</div>
+                <div class="project-body"><div class="project-meta"><span>DESTACADO · E-LEARNING</span><span>02</span></div><h3>AprendeGuitarra</h3><p>Plataforma Next.js con 13 niveles, tablaturas interactivas, metrónomo y evaluación.</p><div class="tags"><span class="tag">Next.js</span><span class="tag">AlphaTab</span><span class="tag">SEO</span></div></div>
+              </article>
+              <article class="project-card">
+                <div class="project-media">MEDIA PENDIENTE / GAMECOLLAB</div>
+                <div class="project-body"><div class="project-meta"><span>RED SOCIAL</span><span>03</span></div><h3>GameCollab</h3><p>Perfiles, proyectos y roles para conectar desarrolladores, artistas, músicos y diseñadores.</p><div class="tags"><span class="tag">Supabase</span><span class="tag">PostgreSQL</span><span class="tag">Storage</span></div></div>
+              </article>
+              <article class="project-card">
+                <div class="project-media">MEDIA PENDIENTE / ALTO BONDI</div>
+                <div class="project-body"><div class="project-meta"><span>GAME JAM · FINALISTA ADVA</span><span>04</span></div><h3>Alto Bondi</h3><p>Conducción competitiva 1 vs 1 en pantalla dividida, construida en cinco días.</p><div class="tags"><span class="tag">Unity</span><span class="tag">Multiplayer</span><span class="tag">Game Jam</span></div></div>
+              </article>
+            </div>
+          </div>
+
+          <div class="ai-preview">
+            <div class="ai-copy">
+              <span class="eyebrow">AI Workflow</span>
+              <h3>La IA acelera. El criterio valida.</h3>
+              <p>Un pipeline interactivo para mostrar qué se delega, qué se decide y cómo se verifica cada entrega.</p>
+              <div class="mini-pipeline"><span>Descubrir</span><span>Especificar</span><span>Planificar</span><span class="active">Construir</span><span>Verificar</span><span>Optimizar</span><span>Entregar</span></div>
+              <span class="button small">Explorar el workflow</span>
+            </div>
+            <img src="/Users/axelivanmolina/Documents/Documentos - MacBook Air de Axel/github/Portafolio2027/public/avatar/axel-chibi-programming-cutout.png" alt="Avatar chibi de Axel programando">
+          </div>
+
+          <div class="content-block">
+            <div class="block-head"><div><span class="eyebrow">Experiencia</span><h3>Cinco años construyendo producto</h3></div><span class="button small">Descargar CV</span></div>
+            <div class="timeline">
+              <div class="timeline-item"><time>NOV 2022 — ACTUALIDAD</time><div><strong>Full Stack Developer · Oversoft</strong><p>Migración de módulos core, APIs .NET, SQL Server, AWS, testing y optimización frontend.</p></div><span class="status ready">Actual</span></div>
+              <div class="timeline-item"><time>ABR — OCT 2022</time><div><strong>Software Developer · AOL Ideas</strong><p>Aplicaciones web y móviles con React, React Native y TypeScript para clientes globales.</p></div><span class="tag">Web / Mobile</span></div>
+              <div class="timeline-item"><time>ENE — MAR 2022</time><div><strong>Operador E-commerce · Casa del Audio</strong><p>Catálogo, SEO, analítica y priorización de backlog con desarrollo.</p></div><span class="tag">E-commerce</span></div>
+              <div class="timeline-item"><time>ENE — DIC 2021</time><div><strong>Desarrollador Web · Trust Digital Producer</strong><p>Landing pages responsivas y rediseños orientados a experiencia de usuario.</p></div><span class="tag">Frontend</span></div>
+            </div>
+          </div>
+
+          <div class="triple-grid">
+            <div class="info-card"><span class="eyebrow">Sobre mí</span><h3>Ingeniería con criterio humano</h3><p>Historia personal, motivaciones e intereses.</p><span class="status pending">Bio pendiente</span></div>
+            <div class="info-card"><span class="eyebrow">Formación</span><h3>Aprendizaje continuo</h3><ul><li>Google AI Professional Certificate · 2026</li><li>Scrum Fundamentals Certified</li><li>Tecnicatura en Programación · UNQ</li></ul></div>
+            <div class="info-card"><span class="eyebrow">Stack</span><h3>Capacidades conectadas</h3><p>Frontend, backend, cloud, testing, datos e IA vinculados a evidencia real.</p><span class="status ready">Datos CV listos</span></div>
+          </div>
+
+          <div class="contact-band"><div><h3>¿Construimos algo sólido?</h3><p>Contacto directo, LinkedIn, GitHub o formulario.</p></div><span class="button">Iniciar conversación</span></div>
+        </div>
+      </div>
+      <p class="note">Responsive: en móvil el hero se apila, los cuatro proyectos pasan a una columna y la navegación conserva CV/contacto. La animación 2.5D se elimina con movimiento reducido. Prioridad de contenido: rol, años, proyectos y CTAs.</p>
+    </section>
+
+    <section class="wire-section" id="project">
+      <div class="section-head">
+        <div><span class="eyebrow">02 / Caso de estudio</span><h2>DiscNativePro como plantilla de proyecto</h2><p>Una estructura reutilizable para contar problema, rol, arquitectura, IA, resultados y aprendizajes.</p></div>
+        <div class="decision"><strong>Decisión UX</strong><span>Demo y repositorio aparecen arriba. Las métricas llevan estado de validación hasta comprobarse antes de publicar.</span></div>
+      </div>
+
+      <div class="browser">
+        <div class="browser-bar"><span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-url">/ es / proyectos / discnativepro</span></div>
+        <div class="page">
+          <nav class="site-nav"><span class="brand">Axel Molina</span><span class="button small">Volver a proyectos</span></nav>
+          <div class="case-hero">
+            <span class="eyebrow">Desktop · Open Source · Inteligencia Artificial</span>
+            <h3>DiscNativePro</h3>
+            <p class="lead">Software de DJ para macOS, Windows y Linux que combina audio de baja latencia con matching armónico asistido por IA.</p>
+            <div class="tags"><span class="tag">C++20</span><span class="tag">JUCE</span><span class="tag">GitHub Actions</span><span class="tag">Multi-provider AI</span></div>
+            <div class="button-row"><span class="button primary">Abrir aplicación</span><span class="button">Ver repositorio</span></div>
+          </div>
+          <div class="media-placeholder case-media">CAPTURA PRINCIPAL O VIDEO · PENDIENTE<br>Formato recomendado 16:9 con poster estático</div>
+          <div class="metrics">
+            <div class="metric"><span class="metric-label">GitHub stars</span><strong>81</strong><span class="status validate">Revalidar</span></div>
+            <div class="metric"><span class="metric-label">Latencia declarada</span><strong>&lt; 3 ms</strong><span class="status validate">Revalidar</span></div>
+            <div class="metric"><span class="metric-label">Versión CV</span><strong>1.6</strong><span class="status validate">Revalidar</span></div>
+            <div class="metric"><span class="metric-label">Plataformas</span><strong>3</strong><span class="status ready">Verificado</span></div>
+          </div>
+          <div class="two-col">
+            <div class="info-card"><span class="eyebrow">El problema</span><h3>Decisiones musicales asistidas, sin depender de la nube</h3><p>[PENDIENTE: explicar el problema inicial, usuarios y contexto de creación.]</p></div>
+            <div class="info-card"><span class="eyebrow">Mi rol</span><h3>Producto, ingeniería y entrega</h3><p>[PENDIENTE: alcance exacto, año, responsabilidades y decisiones principales.]</p></div>
+          </div>
+          <div class="content-block">
+            <div class="block-head"><div><span class="eyebrow">Arquitectura simplificada</span><h3>Un sistema con alternativas explícitas</h3></div></div>
+            <div class="architecture">
+              <div class="arch-node"><strong>Motor de audio</strong><span>C++20 / JUCE<br>Multiplataforma</span></div><span class="arch-arrow">→</span>
+              <div class="arch-node"><strong>Matching armónico</strong><span>Coordinación de reglas<br>y proveedores IA</span></div><span class="arch-arrow">→</span>
+              <div class="arch-node"><strong>Resiliencia</strong><span>Claves cifradas<br>Fallback offline</span></div>
+            </div>
+          </div>
+          <div class="evidence-grid">
+            <div class="evidence-card"><span class="eyebrow">Evidencia verificable</span><h3>Entrega automatizada</h3><ul><li>Builds para Linux y Windows mediante GitHub Actions.</li><li>Publicación de releases con GitHub Releases.</li><li>Autoactualizaciones de la aplicación.</li><li>Integración con Gemini, Claude, OpenAI y DeepSeek.</li></ul></div>
+            <div class="evidence-card"><span class="eyebrow">Historia pendiente</span><h3>Una decisión técnica que valga la pena contar</h3><p>[PENDIENTE: problema detectado, alternativa evaluada, solución elegida y aprendizaje.]</p><span class="status pending">Completar antes de publicar</span></div>
+          </div>
+          <div class="gallery"><div class="media-placeholder">GALERÍA 01<br>PENDIENTE</div><div class="media-placeholder">GALERÍA 02<br>PENDIENTE</div><div class="media-placeholder">GALERÍA 03<br>PENDIENTE</div></div>
+          <div class="next-step"><div><span class="eyebrow">Siguiente proyecto</span><h3>AprendeGuitarra</h3><p>Plataforma interactiva de aprendizaje musical.</p></div><span class="button">Ver caso</span></div>
+        </div>
+      </div>
+      <p class="note">La arquitectura mostrada es conceptual y se basa en funcionalidades del CV. Antes de convertirla en diagrama definitivo se revisará contigo para no afirmar decisiones técnicas no documentadas.</p>
+    </section>
+
+    <section class="wire-section" id="ai">
+      <div class="section-head">
+        <div><span class="eyebrow">03 / AI Workflow</span><h2>La sección diferencial del portfolio</h2><p>Proceso, herramientas, controles humanos y evidencia; no una simple colección de logos.</p></div>
+        <div class="decision"><strong>Decisión UX</strong><span>La visualización es interactiva, pero nunca simula una ejecución real de agentes. Cada capacidad necesita un ejemplo.</span></div>
+      </div>
+
+      <div class="browser">
+        <div class="browser-bar"><span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="browser-url">/ es / ia</span></div>
+        <div class="page">
+          <div class="workflow-hero">
+            <div><span class="eyebrow">AI-Augmented Engineering</span><h3>La IA multiplica la ejecución. La ingeniería mantiene el control.</h3><p>Mi workflow combina contexto, especificación, agentes y verificación para convertir velocidad en resultados confiables.</p><div class="tags"><span class="tag">Copilot</span><span class="tag">Cursor</span><span class="tag">Gemini</span><span class="tag">NotebookLM</span></div></div>
+            <img src="/Users/axelivanmolina/Documents/Documentos - MacBook Air de Axel/github/Portafolio2027/public/avatar/axel-chibi-programming-cutout.png" alt="Avatar chibi de Axel trabajando en una computadora">
+          </div>
+
+          <div class="workflow" aria-label="Etapas del workflow">
+            <div class="step"><span class="step-number">01</span><b>Descubrir</b><span>Contexto y restricciones</span></div>
+            <div class="step"><span class="step-number">02</span><b>Especificar</b><span>Criterios y artefactos</span></div>
+            <div class="step"><span class="step-number">03</span><b>Planificar</b><span>Dependencias y agentes</span></div>
+            <div class="step active"><span class="step-number">04</span><b>Construir</b><span>Implementación asistida</span></div>
+            <div class="step"><span class="step-number">05</span><b>Verificar</b><span>Tests y revisión</span></div>
+            <div class="step"><span class="step-number">06</span><b>Optimizar</b><span>Medir y mejorar</span></div>
+            <div class="step"><span class="step-number">07</span><b>Entregar</b><span>Release y documentación</span></div>
+          </div>
+
+          <div class="stage-detail">
+            <div><span class="eyebrow">Etapa seleccionada / 04</span><h3>Construir</h3><p>Coordinar implementación y generación de recursos manteniendo decisiones explícitas.</p><span class="status pending">Caso real pendiente</span></div>
+            <div class="detail-list">
+              <div class="detail-row"><strong>Objetivo</strong><span>Convertir una especificación validada en incrementos funcionales y revisables.</span></div>
+              <div class="detail-row"><strong>Herramientas</strong><span>[PENDIENTE: IDE, skills, MCP y agentes realmente utilizados.]</span></div>
+              <div class="detail-row"><strong>Control humano</strong><span>Decisiones de arquitectura, revisión de diff, criterios de aceptación y seguridad.</span></div>
+              <div class="detail-row"><strong>Evidencia</strong><span>[PENDIENTE: repositorio, video, artefacto o captura de un caso real.]</span></div>
+            </div>
+          </div>
+
+          <div class="content-block">
+            <div class="block-head"><div><span class="eyebrow">Capability matrix</span><h3>Capacidades que necesitan prueba</h3><p>Los estados permanecen visibles durante el armado y desaparecen al completar el contenido.</p></div></div>
+            <div class="capability-grid">
+              <div class="capability"><h3>IDEs agénticos</h3><p>Herramientas, contexto y forma de dirigir la implementación.</p><span class="status pending">Ejemplo pendiente</span></div>
+              <div class="capability"><h3>Skills personalizados</h3><p>Skill creado, problema resuelto y artefacto reutilizable.</p><span class="status pending">Ejemplo pendiente</span></div>
+              <div class="capability"><h3>Servidores MCP</h3><p>Integraciones, límites y flujo habilitado.</p><span class="status pending">Ejemplo pendiente</span></div>
+              <div class="capability"><h3>Orquestación</h3><p>Roles de agentes, coordinación y revisión humana.</p><span class="status pending">Ejemplo pendiente</span></div>
+              <div class="capability"><h3>Generación de recursos</h3><p>Imágenes, video y recursos integrados al producto.</p><span class="status pending">Ejemplo pendiente</span></div>
+              <div class="capability"><h3>Automatización</h3><p>GitHub Actions, releases y controles de calidad.</p><span class="status ready">Base verificada</span></div>
+            </div>
+          </div>
+
+          <div class="evidence-grid">
+            <div class="evidence-card"><span class="status ready">Caso disponible</span><h3>DiscNativePro / IA con fallback</h3><p>Integración de varios proveedores, claves cifradas localmente y funcionamiento offline.</p><div class="button-row"><span class="button small">Ver proyecto</span><span class="button small">Abrir repositorio</span></div></div>
+            <div class="evidence-card"><span class="status pending">Caso a construir</span><h3>MCP + Skills + Agentes</h3><p>Un ejemplo breve que muestre briefing, delegación, resultado y validación.</p><span class="button small">Definir evidencia</span></div>
+          </div>
+
+          <div class="contact-band"><div><h3>Menos promesas. Más evidencia.</h3><p>El objetivo es que un tech lead pueda entender cómo trabajás, no solo qué herramientas conocés.</p></div><span class="button">Ver proyectos</span></div>
+        </div>
+      </div>
+      <p class="note">Interacción prevista: seleccionar una etapa actualiza el panel sin cambiar de página. En móvil las etapas se muestran en una grilla de dos columnas. Todo el contenido permanece disponible con teclado y sin animación.</p>
+    </section>
+
+    <section class="wire-section" id="inventory">
+      <div class="section-head">
+        <div><span class="eyebrow">04 / Inventario</span><h2>Qué está listo y qué falta</h2><p>El archivo JSON complementario funciona como fuente inicial de contenido para el desarrollo.</p></div>
+        <div class="decision"><strong>Regla editorial</strong><span>No se publican métricas desactualizadas, testimonios inexistentes ni herramientas que no hayas utilizado.</span></div>
+      </div>
+      <div class="inventory-stats">
+        <div class="inventory-stat"><strong>4</strong><span>Proyectos documentados</span></div>
+        <div class="inventory-stat"><strong>4</strong><span>Experiencias incorporadas</span></div>
+        <div class="inventory-stat"><strong>2</strong><span>Avatares disponibles</span></div>
+        <div class="inventory-stat"><strong>2</strong><span>Certificaciones registradas</span></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Proyecto</th><th>Contenido base</th><th>Media</th><th>Caso de estudio</th><th>Validación especial</th></tr></thead>
+          <tbody>
+            <tr><td>DiscNativePro</td><td><span class="status ready">Listo</span></td><td><span class="status pending">Pendiente</span></td><td><span class="status pending">Pendiente</span></td><td>Stars, latencia y versión</td></tr>
+            <tr><td>AprendeGuitarra</td><td><span class="status ready">Listo</span></td><td><span class="status pending">Pendiente</span></td><td><span class="status pending">Pendiente</span></td><td>Repositorio y resultados</td></tr>
+            <tr><td>GameCollab</td><td><span class="status ready">Listo</span></td><td><span class="status pending">Pendiente</span></td><td><span class="status pending">Pendiente</span></td><td>Stack frontend y demo</td></tr>
+            <tr><td>Alto Bondi</td><td><span class="status ready">Listo</span></td><td><span class="status pending">Pendiente</span></td><td><span class="status pending">Pendiente</span></td><td>Contribuciones y versión Unity</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="content-block">
+        <div class="block-head"><div><span class="eyebrow">Bloqueantes editoriales</span><h3>Necesarios antes del lanzamiento</h3></div></div>
+        <div class="checklist">
+          <div class="check">Capturas desktop/mobile y videos cortos de los cuatro proyectos.</div>
+          <div class="check">Ejemplos reales de IDEs agénticos, MCP, skills y orquestación.</div>
+          <div class="check">Métricas profesionales autorizadas para publicación.</div>
+          <div class="check">Credenciales verificables de certificaciones.</div>
+          <div class="check">Bio personal, disponibilidad y tipos de oportunidad buscados.</div>
+          <div class="check">Dominio, destinatario del formulario y CV descargable.</div>
+          <div class="check">Actualización de estrellas, versión y latencia de DiscNativePro.</div>
+          <div class="check">Revisión humana de toda la versión en inglés.</div>
+        </div>
+      </div>
+      <div class="next-step"><div><span class="eyebrow">Siguiente iteración</span><h3>Diseño visual de alta fidelidad</h3><p>Convertir esta estructura en design tokens, componentes y una home visual antes de inicializar Next.js.</p></div><span class="status ready">Base UX preparada</span></div>
+    </section>
+  </main>
+</body>
+</html>

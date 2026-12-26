@@ -1,0 +1,25 @@
+# Netlify config — Portafolio 2027 (Next.js 16 App Router, SSG + proxy)
+# Docs: https://docs.netlify.com/frameworks/next-js/overview/
+
+[build]
+  command = "npm run build"
+  framework = "#next"
+
+  [build.environment]
+    NODE_VERSION = "24"
+    NEXT_TELEMETRY_DISABLED = "1"
+
+# Fallback for the root redirect done by proxy.ts (Accept-Language), in case
+# the Netlify runtime does not execute this fork's proxy file.
+[[redirects]]
+  from = "/"
+  to = "/es"
+  status = 302
+  language = "es"
+  force = true
+
+[[redirects]]
+  from = "/"
+  to = "/en"
+  status = 302
+  force = true

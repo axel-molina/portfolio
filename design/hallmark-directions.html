@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tres direcciones para el portfolio de Axel Molina</title>
+<meta name="description" content="Tres direcciones visuales para el portfolio 2027 de Axel Molina: Blueprint, Console y Dose.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2320304f'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23f3f5f8' font-family='sans-serif'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@500&family=Host+Grotesk:wght@400;500&family=Atkinson+Hyperlegible+Mono:wght@400;500&family=Schibsted+Grotesk:wght@700&family=Instrument+Sans:wght@400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · v2.0.0 · genre modern-minimal · job hire · deal portfolio-personal-axel-molina-de64·ccadcf03·2026-12-25·r0 · themes blueprint (cyanotype), console (graphite), dose (white) · scope hero-comparison · posture drenched/restrained/committed · hero Index/Index/Corridor · nav floating-keyline/masthead/masthead · imagery user avatar x3 · motion one settle, blueprint dim draws once, dose light still */
+/* critique: P4 H4 E3 S4 R4 V4 · weakest E: cyanotype blend on cartoon art needs visual check */
+/* waive scope · hero-only comparison by request; full anatomy deferred to the chosen direction */
+/* waive 37 · three themed systems in one comparison document; each block keeps three families or fewer */
+/* waive console-photo · the user's chibi prints amber as the person, per the theme's two meanings */
+/* waive 44c · comparison chrome: the shell intro is a caption row; proposal A owns the first screen and its fold */
+/* waive 59 · the three proposals are contiguous full-bleed screens, not stacked content sections */
+/* waive 77 · the thin container is the shell intro caption row, chrome rather than a content section */
+/* answered F4 · one filled primary per proposal; three proposals carry three primaries */
+/* answered F19 · each theme block keeps three weights or fewer; the comparison spans four */
+/* answered F3 · display heads carry text-wrap: balance; body copy pretty */
+/* answered 6b · Dose keeps the Corridor centred head but flushes the tray left, breaking the single axis */
+/* answered paths · absolute local paths per the preview protocol; the production Next.js build serves /public */
+
+:root {
+  --shell-paper: oklch(97% 0.005 85);
+  --shell-ink: oklch(22% 0.01 250);
+  --shell-muted: oklch(48% 0.012 250);
+  --shell-rule: oklch(88% 0.008 250);
+  --shell-selection: oklch(88% 0.03 250);
+  --shell-thumb: oklch(78% 0.012 250);
+  --font-shell: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  /* A · Blueprint palette */
+  --bp-paper: oklch(35% 0.105 256); --bp-paper-2: oklch(31% 0.10 257); --bp-paper-3: oklch(26.5% 0.095 258);
+  --bp-ink: oklch(97% 0.012 240); --bp-ink-2: oklch(90% 0.025 242); --bp-muted: oklch(80% 0.045 244);
+  --bp-rule: oklch(93% 0.02 240 / 0.85); --bp-rule-2: oklch(93% 0.02 240 / 0.32);
+  --bp-grid: oklch(97% 0.01 240 / 0.09); --bp-grid-2: oklch(97% 0.01 240 / 0.2);
+  --bp-accent: oklch(97% 0.012 240); --bp-accent-ink: oklch(33% 0.105 256); --bp-focus: oklch(97% 0.012 240);
+  /* B · Console palette */
+  --cs-paper: oklch(17% 0.008 250); --cs-paper-2: oklch(21% 0.009 250); --cs-paper-3: oklch(13.5% 0.007 250);
+  --cs-ink: oklch(95% 0.005 250); --cs-ink-2: oklch(83% 0.008 250); --cs-muted: oklch(71% 0.01 250);
+  --cs-rule: oklch(31% 0.01 250); --cs-rule-2: oklch(42% 0.012 250);
+  --cs-accent: oklch(82% 0.15 80); --cs-accent-ink: oklch(18% 0.04 75); --cs-accent-soft: oklch(29% 0.05 80); --cs-focus: oklch(82% 0.15 80);
+  --cs-cool: oklch(77% 0.12 245); --cs-cool-soft: oklch(29% 0.05 245);
+  /* C · Dose palette */
+  --ds-paper: oklch(97.6% 0.011 88); --ds-paper-2: oklch(96.5% 0.02 160); --ds-paper-3: oklch(93% 0.036 160);
+  --ds-ink: oklch(21% 0.025 170); --ds-ink-2: oklch(31% 0.02 170); --ds-muted: oklch(49% 0.024 165);
+  --ds-rule: oklch(86.5% 0.022 140);
+  --ds-accent: oklch(50% 0.13 160); --ds-accent-deep: oklch(42% 0.11 162); --ds-accent-soft: oklch(88% 0.08 160); --ds-accent-ink: oklch(99% 0.006 160);
+  --ds-focus: oklch(45% 0.14 160);
+  --ds-p-thu: oklch(86.5% 0.075 160);
+  --ds-light: oklch(99.4% 0.016 84); --ds-glint: oklch(100% 0 0);
+  --ds-shadow-lift: 0 1px 1px oklch(30% 0.03 165 / 0.10), 8px 18px 28px -14px oklch(36% 0.06 165 / 0.32), 18px 40px 60px -30px oklch(40% 0.08 165 / 0.30);
+  --text-display: clamp(2.75rem, 5.6vw, 5.25rem);
+  --text-display-s: clamp(2rem, 3.6vw, 3.75rem);
+  --text-section: clamp(1.75rem, 3vw, 3.25rem);
+  --text-title: 1.5625rem;
+  --text-lead: 1.3125rem;
+  --text-md: 1rem;
+  --text-sm: 0.875rem;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px;
+  --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px;
+  --space-3xl: 96px; --space-4xl: 144px;
+  --container: 1440px; --gutter: clamp(20px, 4.4vw, 64px);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { overflow-x: clip; scroll-behavior: smooth; }
+body {
+  margin: 0; overflow-x: clip;
+  background: transparent; color: var(--shell-ink);
+  font: 400 var(--text-md)/1.55 var(--font-shell);
+  font-synthesis: none; text-wrap: pretty;
+  -webkit-font-smoothing: antialiased;
+}
+main { background: var(--shell-paper); }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+a { color: inherit; }
+button { font: inherit; }
+:focus-visible { outline: 2px solid var(--shell-ink); outline-offset: 2px; }
+::selection { background: var(--shell-selection); }
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: var(--shell-paper); }
+::-webkit-scrollbar-thumb { background: var(--shell-thumb); border-radius: 5px; border: 2px solid var(--shell-paper); }
+::-webkit-scrollbar-thumb:hover { background: var(--shell-muted); }
+
+.container { max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+
+.shell-top {
+  position: sticky; top: 0; z-index: 300;
+  background: color-mix(in oklab, var(--shell-paper) 92%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--shell-rule);
+}
+.shell-top .container {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-md);
+  min-height: 56px; flex-wrap: wrap; padding-block: var(--space-xs);
+}
+.shell-title { font-size: var(--text-sm); font-weight: 500; }
+.shell-nav { display: flex; gap: var(--space-lg); }
+.shell-nav a {
+  font-size: var(--text-sm); font-weight: 500; text-decoration: none;
+  color: var(--shell-muted); padding-block: var(--space-xs);
+  border-bottom: 1px solid transparent;
+  transition: color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+}
+.shell-nav a:hover { color: var(--shell-ink); border-bottom-color: var(--shell-ink); }
+.shell-intro { padding-block: var(--space-sm) var(--space-md); display: flex; align-items: baseline; gap: var(--space-lg); flex-wrap: wrap; }
+.shell-intro h1 { font-size: 1.375rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
+.shell-intro p { margin-top: 0; color: var(--shell-muted); font-size: var(--text-sm); max-width: 62ch; }
+
+.proposal { min-height: 760px; display: flex; flex-direction: column; scroll-margin-top: 56px; }
+.pick-caption { font-size: var(--text-sm); font-weight: 500; padding-block: var(--space-md); }
+.pick-caption strong { font-weight: 500; }
+.pick-caption span { color: var(--color-muted); }
+
+/* ============ A · Blueprint (cyanotype) ============ */
+.t-blueprint {
+  --color-paper: var(--bp-paper); --color-paper-2: var(--bp-paper-2); --color-paper-3: var(--bp-paper-3);
+  --color-ink: var(--bp-ink); --color-ink-2: var(--bp-ink-2); --color-muted: var(--bp-muted);
+  --color-rule: var(--bp-rule); --color-rule-2: var(--bp-rule-2);
+  --color-grid: var(--bp-grid); --color-grid-2: var(--bp-grid-2);
+  --color-accent: var(--bp-accent); --color-accent-ink: var(--bp-accent-ink); --color-focus: var(--bp-focus);
+  --font-display: "Chakra Petch", ui-sans-serif, sans-serif;
+  --font-body: "IBM Plex Sans", ui-sans-serif, sans-serif;
+  --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
+  --radius-card: 0; --rule-hair: 1px; --rule-heavy: 2px;
+  --tracking-display: -0.012em; --display-weight: 600; --sheet-inset: 20px; --tick: 14px;
+  background: var(--color-paper); color: var(--color-ink);
+  font-family: var(--font-body);
+}
+.t-blueprint :focus-visible { outline-color: var(--color-focus); }
+.t-blueprint ::selection { background: var(--color-paper-3); color: var(--color-ink); }
+.t-blueprint .pick-caption { color: var(--color-ink); }
+.bp-sheet {
+  position: relative; flex: 1; display: flex; flex-direction: column;
+  border: var(--rule-hair) solid var(--color-rule);
+}
+.t-blueprint > .container { padding-bottom: var(--space-lg); display: flex; flex-direction: column; flex: 1; }
+.bp-sheet::after { content: ""; position: absolute; inset: 5px; border: var(--rule-hair) solid var(--color-rule-2); pointer-events: none; }
+.bp-nav {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+.bp-wordmark { font-family: var(--font-display); font-weight: 600; font-size: 1.0625rem; letter-spacing: 0.02em; text-transform: uppercase; text-decoration: none; }
+.bp-nav a.bp-contact {
+  font-size: var(--text-sm); font-weight: 500; text-decoration: none;
+  border: var(--rule-hair) solid var(--color-rule); padding: var(--space-xs) var(--space-md);
+  min-height: 44px; display: inline-flex; align-items: center;
+  transition: background-color var(--dur-short) var(--ease-out);
+}
+.bp-nav a.bp-contact:hover { background: var(--color-paper-2); }
+.bp-hero {
+  flex: 1; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: var(--space-xl); align-items: center;
+  padding: var(--space-lg) var(--space-lg);
+}
+.bp-copy h2 {
+  font-family: var(--font-display); font-weight: var(--display-weight);
+  font-size: clamp(2rem, 4.6vw, 4.5rem); line-height: 1.02; letter-spacing: var(--tracking-display);
+  text-transform: uppercase; max-width: 20ch;
+}
+.bp-copy .lead { margin-top: var(--space-lg); font-size: var(--text-lead); line-height: 1.5; color: var(--color-ink-2); max-width: 44ch; }
+.bp-actions { display: flex; flex-wrap: wrap; gap: var(--space-md); margin-top: var(--space-xl); }
+.bp-btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px;
+  padding: var(--space-sm) var(--space-lg); border-radius: 0;
+  border: var(--rule-hair) solid var(--color-rule); background: transparent;
+  color: var(--color-ink); font-weight: 500; font-size: var(--text-md); text-decoration: none;
+  transition: background-color var(--dur-short) var(--ease-out);
+}
+.bp-btn:hover { background: var(--color-paper-2); }
+.bp-btn--primary { background: var(--color-ink); border-color: var(--color-ink); color: var(--color-accent-ink); }
+.bp-btn--primary:hover { background: var(--color-ink-2); }
+.bp-visual { display: flex; flex-direction: column; gap: var(--space-lg); min-width: 0; }
+.bp-plate {
+  position: relative; border: var(--rule-hair) solid var(--color-rule);
+  background:
+    linear-gradient(var(--color-grid-2) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-grid-2) 1px, transparent 1px),
+    linear-gradient(var(--color-grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-grid) 1px, transparent 1px),
+    var(--color-paper-3);
+  background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px, auto;
+  aspect-ratio: 4 / 4.6; overflow: hidden;
+}
+.bp-plate::after { content: ""; position: absolute; inset: 5px; z-index: 2; border: var(--rule-hair) solid var(--color-rule-2); pointer-events: none; }
+.bp-plate img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center bottom;
+  filter: grayscale(1) contrast(1.3) brightness(0.9); mix-blend-mode: screen;
+}
+.bp-dim { position: relative; padding-top: var(--space-lg); }
+.bp-dim-value {
+  position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  font-family: var(--font-outlier); font-weight: 500; font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums; white-space: nowrap;
+}
+.bp-dim-line { position: relative; height: var(--rule-hair); background: var(--color-rule); transform-origin: left center; }
+.bp-dim-line::before, .bp-dim-line::after {
+  content: ""; position: absolute; top: calc(var(--tick) / -2);
+  width: var(--rule-hair); height: var(--tick); background: var(--color-rule); transform: rotate(45deg);
+}
+.bp-dim-line::before { left: 0; } .bp-dim-line::after { right: 0; }
+.bp-dim-ends { display: flex; justify-content: space-between; margin-top: var(--space-xs); font-family: var(--font-outlier); font-weight: 500; font-size: var(--text-sm); color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.bp-titleblock {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: var(--rule-heavy) solid var(--color-rule);
+}
+.bp-cell { padding: var(--space-sm) var(--space-lg); border-right: var(--rule-hair) solid var(--color-rule-2); min-width: 0; }
+.bp-cell:last-child { border-right: 0; }
+.bp-cell dt { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.bp-cell dd { margin: var(--space-2xs) 0 0; font-size: var(--text-md); font-weight: 500; overflow-wrap: break-word; }
+.bp-cell dd.num { font-family: var(--font-outlier); font-variant-numeric: tabular-nums; }
+
+/* ============ B · Console (graphite) ============ */
+.t-console {
+  --color-paper: var(--cs-paper); --color-paper-2: var(--cs-paper-2); --color-paper-3: var(--cs-paper-3);
+  --color-ink: var(--cs-ink); --color-ink-2: var(--cs-ink-2); --color-muted: var(--cs-muted);
+  --color-rule: var(--cs-rule); --color-rule-2: var(--cs-rule-2);
+  --color-accent: var(--cs-accent); --color-accent-ink: var(--cs-accent-ink); --color-accent-soft: var(--cs-accent-soft); --color-focus: var(--cs-focus);
+  --color-cool: var(--cs-cool); --color-cool-soft: var(--cs-cool-soft);
+  --font-display: "Host Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-display);
+  --font-outlier: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+  --radius-card: 10px; --radius-pill: 6px; --rule-hair: 1px;
+  --tracking-display: -0.03em; --display-weight: 500;
+  background: var(--color-paper); color: var(--color-ink);
+  font-family: var(--font-body);
+}
+.t-console :focus-visible { outline-color: var(--color-focus); }
+.t-console ::selection { background: color-mix(in oklab, var(--color-accent) 30%, transparent); }
+.t-console .pick-caption { color: var(--color-ink); }
+.cs-masthead { text-align: center; padding: var(--space-lg) var(--gutter) var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.cs-wordmark { font-family: var(--font-display); font-weight: 500; font-size: 1.75rem; letter-spacing: -0.02em; text-decoration: none; display: inline-block; padding-block: var(--space-2xs); }
+.cs-masthead-row { display: flex; justify-content: center; gap: var(--space-lg); margin-top: var(--space-xs); }
+.cs-masthead-row a { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); text-decoration: underline; text-decoration-color: var(--color-rule-2); text-underline-offset: 3px; padding-block: var(--space-xs); transition: color var(--dur-short) var(--ease-out); }
+.cs-masthead-row a:hover { color: var(--color-accent); }
+.cs-hero {
+  flex: 1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: var(--space-2xl); align-items: center;
+  padding-block: var(--space-xl);
+}
+.cs-copy h2 {
+  font-family: var(--font-display); font-weight: var(--display-weight);
+  font-size: var(--text-display); line-height: 1.04; letter-spacing: var(--tracking-display);
+  max-width: 16ch;
+}
+.cs-copy .lead { margin-top: var(--space-lg); font-size: var(--text-lead); line-height: 1.5; color: var(--color-ink-2); max-width: 42ch; }
+.cs-actions { display: flex; flex-wrap: wrap; gap: var(--space-md); margin-top: var(--space-xl); }
+.cs-btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 48px;
+  padding: var(--space-sm) var(--space-lg); border-radius: var(--radius-pill);
+  border: var(--rule-hair) solid var(--color-rule-2); background: var(--color-paper-2);
+  color: var(--color-ink); font-weight: 500; font-size: var(--text-md); text-decoration: none;
+  transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+}
+.cs-btn:hover { border-color: var(--color-muted); }
+.cs-btn--primary { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-accent-ink); }
+.cs-btn--primary:hover { background: color-mix(in oklab, var(--color-accent) 88%, var(--color-ink)); border-color: transparent; }
+.cs-panels {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--rule-hair); background: var(--color-rule);
+  border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); overflow: hidden;
+}
+.cs-panels > * { background: var(--color-paper-2); min-width: 0; }
+.cs-person { position: relative; background: var(--color-accent); display: flex; flex-direction: column; }
+.cs-person img { width: 100%; height: 240px; object-fit: contain; object-position: center bottom; filter: grayscale(1) contrast(1.05); mix-blend-mode: multiply; }
+.cs-person figcaption { font-size: var(--text-sm); font-weight: 500; color: var(--color-accent-ink); padding: var(--space-xs) var(--space-md) var(--space-sm); }
+.cs-reading { display: flex; flex-direction: column; justify-content: center; gap: var(--space-xs); padding: var(--space-lg); }
+.cs-reading-value { font-family: var(--font-outlier); font-weight: 400; font-size: clamp(3.5rem, 6vw, 5.5rem); line-height: 1; letter-spacing: -0.04em; color: var(--color-cool); font-variant-numeric: tabular-nums slashed-zero; }
+.cs-reading-unit { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); }
+.cs-fact { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-md); padding: var(--space-sm) var(--space-lg); }
+.cs-fact dt { font-size: var(--text-sm); font-weight: 500; color: var(--color-muted); flex-shrink: 0; }
+.cs-fact dd { margin: 0; font-size: var(--text-md); font-weight: 500; text-align: right; overflow-wrap: break-word; }
+.cs-fact dd.measured { font-family: var(--font-outlier); font-weight: 400; font-size: var(--text-sm); color: var(--color-cool); font-variant-numeric: tabular-nums; }
+
+/* ============ C · Dose (white) ============ */
+.t-dose {
+  --color-paper: var(--ds-paper); --color-paper-2: var(--ds-paper-2); --color-paper-3: var(--ds-paper-3);
+  --color-ink: var(--ds-ink); --color-ink-2: var(--ds-ink-2); --color-muted: var(--ds-muted);
+  --color-rule: var(--ds-rule);
+  --color-accent: var(--ds-accent); --color-accent-deep: var(--ds-accent-deep); --color-accent-soft: var(--ds-accent-soft); --color-accent-ink: var(--ds-accent-ink);
+  --color-focus: var(--ds-focus);
+  --p-thu: var(--ds-p-thu);
+  --light: var(--ds-light); --glint: var(--ds-glint);
+  --font-display: "Schibsted Grotesk", ui-sans-serif, sans-serif;
+  --font-body: "Instrument Sans", ui-sans-serif, sans-serif;
+  --font-outlier: "DM Mono", ui-monospace, monospace;
+  --radius-card: 14px; --radius-input: 10px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-lift: var(--ds-shadow-lift);
+  --tracking-display: -0.03em; --display-weight: 700;
+  position: relative;
+  background: var(--color-paper); color: var(--color-ink);
+  font-family: var(--font-body);
+}
+.t-dose::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.5;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.t-dose :focus-visible { outline-color: var(--color-focus); }
+.t-dose ::selection { background: var(--color-accent-soft); }
+.t-dose .pick-caption { color: var(--color-ink); position: relative; }
+.ds-light { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.ds-light i {
+  position: absolute; top: -20%; height: 150%; width: 16%;
+  background: var(--light); filter: blur(34px); opacity: 0.55; transform: skewX(-18deg);
+}
+.ds-light i:nth-child(1) { left: 6%; }
+.ds-light i:nth-child(2) { left: 30%; width: 9%; opacity: 0.4; }
+.ds-light i:nth-child(3) { left: 55%; }
+.ds-light i:nth-child(4) { left: 79%; width: 11%; opacity: 0.45; }
+.ds-nav {
+  position: relative; display: flex; align-items: center; justify-content: space-between; gap: var(--space-md);
+  padding-block: var(--space-md);
+}
+.ds-wordmark { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; letter-spacing: -0.02em; text-decoration: none; padding-block: var(--space-2xs); }
+.ds-contact {
+  display: inline-flex; align-items: center; min-height: 44px; padding: var(--space-xs) var(--space-lg);
+  border-radius: var(--radius-input); border: 0; text-decoration: none;
+  font-weight: 500; font-size: var(--text-sm); color: var(--color-ink);
+  background: linear-gradient(color-mix(in oklab, var(--glint) 40%, transparent), transparent 55%), color-mix(in oklab, var(--p-thu) 30%, transparent);
+  box-shadow: inset 0 1px 0 var(--glint), 0 0 0 1px var(--color-rule), 0 3px 0 var(--color-rule);
+  transition: transform var(--dur-micro) var(--ease-out);
+}
+.ds-contact:active { transform: translateY(3px); }
+.ds-hero { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding-block: var(--space-xl) var(--space-2xl); }
+.ds-copy { max-width: 900px; }
+.ds-copy h2 {
+  font-family: var(--font-display); font-weight: var(--display-weight);
+  font-size: clamp(2.5rem, 6.4vw, 5rem); line-height: 1.02; letter-spacing: var(--tracking-display);
+}
+.ds-copy .lead { margin-top: var(--space-lg); font-size: var(--text-lead); line-height: 1.5; color: var(--color-ink-2); max-width: 44ch; margin-inline: auto; }
+.ds-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-md); margin-top: var(--space-xl); }
+.ds-btn {
+  display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 var(--space-lg);
+  border: 0; border-radius: var(--radius-input); text-decoration: none;
+  font: 500 var(--text-md) var(--font-body); color: var(--color-ink);
+  background: linear-gradient(color-mix(in oklab, var(--glint) 45%, transparent), transparent 50%), color-mix(in oklab, var(--p-thu) 26%, transparent);
+  box-shadow: inset 0 1px 0 var(--glint), 0 0 0 1px var(--color-rule), 0 3px 0 var(--color-rule);
+  transition: transform var(--dur-micro) var(--ease-out);
+}
+.ds-btn--primary {
+  background: linear-gradient(var(--color-accent), var(--color-accent-deep)); color: var(--color-accent-ink);
+  box-shadow: inset 0 1px 0 color-mix(in oklab, var(--glint) 35%, transparent), 0 0 0 1px var(--color-accent-deep), 0 3px 0 var(--color-accent-deep);
+}
+.ds-btn:active { transform: translateY(3px); }
+.ds-tray { display: flex; align-items: center; justify-content: flex-start; gap: var(--space-xl); margin-top: var(--space-2xl); flex-wrap: wrap; width: 100%; max-width: 640px; }
+.ds-plastic {
+  --t: var(--p-thu);
+  position: relative; width: 250px; aspect-ratio: 4 / 4.8; border-radius: var(--radius-card); overflow: hidden;
+  background: linear-gradient(color-mix(in oklab, var(--glint) 32%, transparent), transparent 18%), color-mix(in oklab, var(--t) 62%, transparent);
+  box-shadow: inset 0 1.5px 0 var(--glint), inset 0 -24px 36px -28px color-mix(in oklab, var(--t) 45%, var(--color-ink)), var(--shadow-lift);
+}
+.ds-plastic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center bottom; filter: saturate(0.85) contrast(0.96); }
+.ds-plastic::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(color-mix(in oklab, var(--glint) 30%, transparent), transparent 20%), color-mix(in oklab, var(--t) 42%, transparent);
+  box-shadow: inset 0 1.5px 0 var(--glint);
+}
+.ds-label {
+  position: relative; width: 300px; text-align: left;
+  background: var(--glint); border-radius: var(--radius-input);
+  box-shadow: var(--shadow-lift); padding: var(--space-lg);
+  font-family: var(--font-outlier); font-variant-numeric: tabular-nums;
+}
+.ds-label::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0.5;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.ds-label-name { font-size: 1.125rem; font-weight: 500; color: var(--color-ink); }
+.ds-label-role { font-size: var(--text-sm); color: var(--color-muted); margin-top: var(--space-2xs); }
+.ds-label dl { margin: var(--space-md) 0 0; display: grid; gap: var(--space-xs); }
+.ds-label dl div { display: flex; justify-content: space-between; gap: var(--space-md); border-top: 1px dashed var(--color-rule); padding-top: var(--space-xs); }
+.ds-label dt { font-size: var(--text-sm); color: var(--color-muted); }
+.ds-label dd { margin: 0; font-size: var(--text-sm); font-weight: 500; color: var(--color-ink); text-align: right; }
+.ds-stamp {
+  position: absolute; right: var(--space-md); bottom: var(--space-md);
+  width: 74px; height: 74px; border-radius: 50%;
+  border: 2px solid var(--color-accent); box-shadow: inset 0 0 0 3px var(--glint), inset 0 0 0 5px var(--color-accent);
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  font-size: 0.6875rem; font-weight: 500; line-height: 1.25; color: var(--color-accent);
+  transform: rotate(2deg); background: color-mix(in oklab, var(--color-accent-soft) 30%, transparent);
+}
+.ds-label { padding-bottom: var(--space-3xl); }
+
+/* ============ entrances, motion, responsive ============ */
+.settle { opacity: 1; transform: none; }
+.js .settle { transform: translateY(8px); }
+.js .settle.inview { animation: rise var(--dur-long) var(--ease-out) forwards; animation-delay: calc(var(--i, 0) * 60ms); }
+@keyframes rise { to { transform: none; } }
+.js .bp-dim-line.inview { animation: draw 620ms var(--ease-out) 120ms backwards; }
+@keyframes draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+.shell-foot { border-top: 1px solid var(--shell-rule); padding-block: var(--space-xl); }
+.shell-foot p { color: var(--shell-muted); font-size: var(--text-sm); max-width: 60ch; }
+
+@media (max-width: 60rem) {
+  .proposal { min-height: 0; }
+  .bp-hero, .cs-hero { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); padding-block: var(--space-lg); }
+  .bp-visual { max-width: 420px; }
+  .bp-titleblock { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bp-cell:nth-child(2) { border-right: 0; }
+  .bp-cell:nth-child(-n+2) { border-bottom: var(--rule-hair) solid var(--color-rule-2); }
+  .cs-panels { max-width: 560px; }
+  .ds-tray { gap: var(--space-lg); }
+  .shell-intro { padding-block: var(--space-lg) var(--space-md); }
+}
+@media (max-width: 40rem) {
+  .shell-top .container { justify-content: center; }
+  .bp-nav { flex-wrap: wrap; }
+  .cs-person img { height: 200px; }
+  .ds-plastic { width: 210px; }
+  .ds-label { width: min(300px, 100%); }
+  .bp-actions .bp-btn, .cs-actions .cs-btn { flex: 1 1 auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0ms !important; transition-duration: 0.01ms !important; }
+  .js .settle, .js .bp-dim-line { opacity: 1; transform: none; animation: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="shell-top">
+  <div class="container">
+    <p class="shell-title">Portfolio 2027 de Axel Molina</p>
+    <nav class="shell-nav" aria-label="Direcciones">
+      <a href="#blueprint">Blueprint</a>
+      <a href="#console">Console</a>
+      <a href="#dose">Dose</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container shell-intro">
+    <h1>Tres direcciones para elegir</h1>
+    <p>Cada propuesta muestra el hero con su propio material. Elegí una y desarrollo el sitio completo con esa identidad.</p>
+  </div>
+
+  <!-- A · Blueprint -->
+  <section id="blueprint" class="proposal t-blueprint" aria-label="Propuesta A, Blueprint">
+    <div class="container">
+      <p class="pick-caption"><strong>Propuesta A: Blueprint.</strong> <span>La ficha técnica del desarrollador: todo es línea, cota y plano.</span></p>
+      <div class="bp-sheet">
+        <nav class="bp-nav" aria-label="Blueprint">
+          <a class="bp-wordmark" href="#blueprint" aria-label="Axel Molina, inicio">Axel Molina</a>
+          <a class="bp-contact" href="mailto:ivanmolina052@gmail.com">Contacto</a>
+        </nav>
+        <div class="bp-hero">
+          <div class="bp-copy">
+            <h2 class="settle" style="--i:0">Producto con código.<br>Proceso con IA.</h2>
+            <p class="lead settle" style="--i:1">Cinco años construyendo productos con React, Next.js, TypeScript y&nbsp;.NET.</p>
+            <div class="bp-actions settle" style="--i:2">
+              <a class="bp-btn bp-btn--primary" href="https://github.com/axel-molina" target="_blank" rel="noopener">Ver proyectos</a>
+              <a class="bp-btn" href="/Users/axelivanmolina/Documents/Documentos%20-%20MacBook%20Air%20de%20Axel/github/Portafolio2027/public/cv/Axel-Molina-CV.pdf" download>Descargar CV</a>
+            </div>
+          </div>
+          <div class="bp-visual settle" style="--i:1">
+            <figure class="bp-plate">
+              <img src="/Users/axelivanmolina/Documents/Documentos%20-%20MacBook%20Air%20de%20Axel/github/Portafolio2027/public/avatar/axel-chibi-cutout.png" width="958" height="1570" alt="Avatar chibi de Axel Molina impreso como cianotipia" fetchpriority="high">
+            </figure>
+            <div class="bp-dim" role="img" aria-label="Cota de experiencia: de 2021 a 2027, más de cinco años">
+              <span class="bp-dim-value">5+&nbsp;años</span>
+              <div class="bp-dim-line"></div>
+              <div class="bp-dim-ends"><span>2021</span><span>2027</span></div>
+            </div>
+          </div>
+        </div>
+        <dl class="bp-titleblock">
+          <div class="bp-cell"><dt>Nombre</dt><dd>Axel Molina</dd></div>
+          <div class="bp-cell"><dt>Rol</dt><dd>Full Stack Developer</dd></div>
+          <div class="bp-cell"><dt>Ubicación</dt><dd>Buenos Aires</dd></div>
+          <div class="bp-cell"><dt>Lámina</dt><dd class="num">01 / 03</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- B · Console -->
+  <section id="console" class="proposal t-console" aria-label="Propuesta B, Console">
+    <div class="container">
+      <p class="pick-caption"><strong>Propuesta B: Console.</strong> <span>Un instrumento de lectura: la persona en ámbar, los datos en azul.</span></p>
+    </div>
+    <header class="cs-masthead">
+      <a class="cs-wordmark" href="#console" aria-label="Axel Molina, inicio">Axel Molina</a>
+      <div class="cs-masthead-row">
+        <a href="https://github.com/axel-molina" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:ivanmolina052@gmail.com">Contacto</a>
+      </div>
+    </header>
+    <div class="container cs-hero">
+      <div class="cs-copy">
+        <h2 class="settle" style="--i:0">Producto con código. Proceso con IA.</h2>
+        <p class="lead settle" style="--i:1">Cinco años construyendo productos con React, Next.js, TypeScript y&nbsp;.NET.</p>
+        <div class="cs-actions settle" style="--i:2">
+          <a class="cs-btn cs-btn--primary" href="https://github.com/axel-molina" target="_blank" rel="noopener">Ver proyectos</a>
+          <a class="cs-btn" href="/Users/axelivanmolina/Documents/Documentos%20-%20MacBook%20Air%20de%20Axel/github/Portafolio2027/public/cv/Axel-Molina-CV.pdf" download>Descargar CV</a>
+        </div>
+      </div>
+      <div class="cs-panels settle" style="--i:1">
+        <figure class="cs-person">
+          <img src="/Users/axelivanmolina/Documents/Documentos%20-%20MacBook%20Air%20de%20Axel/github/Portafolio2027/public/avatar/axel-chibi-cutout.png" width="958" height="1570" alt="Avatar chibi de Axel Molina, la persona detrás del instrumento" loading="lazy">
+          <figcaption>Axel Molina</figcaption>
+        </figure>
+        <div class="cs-reading">
+          <span class="cs-reading-value">5+</span>
+          <span class="cs-reading-unit">años de experiencia</span>
+        </div>
+        <dl style="display:contents">
+          <div class="cs-fact"><dt>Base</dt><dd>Buenos Aires, Argentina</dd></div>
+          <div class="cs-fact"><dt>Desde</dt><dd class="measured">2021</dd></div>
+          <div class="cs-fact"><dt>Stack</dt><dd>React, Next.js, TypeScript, .NET</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- C · Dose -->
+  <section id="dose" class="proposal t-dose" aria-label="Propuesta C, Dose">
+    <div class="ds-light" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="container">
+      <p class="pick-caption"><strong>Propuesta C: Dose.</strong> <span>Plástico translúcido y luz de mañana: una etiqueta que presenta a Axel.</span></p>
+      <nav class="ds-nav" aria-label="Dose">
+        <a class="ds-wordmark" href="#dose" aria-label="Axel Molina, inicio">Axel Molina</a>
+        <a class="ds-contact" href="mailto:ivanmolina052@gmail.com">Contacto</a>
+      </nav>
+      <div class="ds-hero">
+        <div class="ds-copy">
+          <h2 class="settle" style="--i:0">Producto con código.<br>Proceso con IA.</h2>
+          <p class="lead settle" style="--i:1">Cinco años construyendo productos con React, Next.js, TypeScript y&nbsp;.NET.</p>
+          <div class="ds-actions settle" style="--i:2">
+            <a class="ds-btn ds-btn--primary" href="https://github.com/axel-molina" target="_blank" rel="noopener">Ver proyectos</a>
+            <a class="ds-btn" href="/Users/axelivanmolina/Documents/Documentos%20-%20MacBook%20Air%20de%20Axel/github/Portafolio2027/public/cv/Axel-Molina-CV.pdf" download>Descargar CV</a>
+          </div>
+        </div>
+        <div class="ds-tray settle" style="--i:3">
+          <div class="ds-plastic">
+            <img src="/Users/axelivanmolina/Documents/Documentos%20-%20MacBook%20Air%20de%20Axel/github/Portafolio2027/public/avatar/axel-chibi-cutout.png" width="958" height="1570" alt="Avatar chibi de Axel Molina bajo un panel de plástico translúcido" loading="lazy">
+          </div>
+          <div class="ds-label">
+            <p class="ds-label-name">Axel Molina</p>
+            <p class="ds-label-role">Full Stack Developer</p>
+            <dl>
+              <div><dt>Experiencia</dt><dd>5+&nbsp;años</dd></div>
+              <div><dt>Base</dt><dd>Buenos Aires</dd></div>
+              <div><dt>Stack</dt><dd>React, Next.js, .NET</dd></div>
+            </dl>
+            <span class="ds-stamp" aria-label="Sello: verificado con el CV, 2026">CV<br>2026</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="shell-foot">
+  <div class="container">
+    <p>Las tres usan el avatar chibi real y el CV verificable. La dirección elegida define tipografías, color, superficies y motion del sitio completo en Next.js.</p>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+requestAnimationFrame(function () {
+  document.querySelectorAll('.settle, .bp-dim-line').forEach(function (el) { el.classList.add('inview'); });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,429 @@
+{
+  "meta": {
+    "portfolioYear": 2027,
+    "version": "draft-01",
+    "updatedAt": "2026-12-25",
+    "defaultLocale": "es",
+    "supportedLocales": ["es", "en"],
+    "statusLegend": {
+      "verified": "Dato extraído del CV o suministrado por Axel",
+      "verify_before_publish": "Dato existente que debe actualizarse o confirmarse antes del lanzamiento",
+      "pending": "Contenido o recurso todavía no suministrado"
+    }
+  },
+  "profile": {
+    "status": "verified",
+    "name": "Axel Molina",
+    "role": "Full Stack Developer",
+    "specialties": ["React", "Next.js", "TypeScript", ".NET", "AI-Augmented Engineering"],
+    "experienceYears": "5+",
+    "location": "Buenos Aires, Argentina",
+    "email": "ivanmolina052@gmail.com",
+    "linkedin": "https://linkedin.com/in/axelmolina-dev",
+    "github": "https://github.com/axel-molina",
+    "summary": "Desarrollador Full Stack con más de cinco años de experiencia y una base sólida en e-commerce. Trabajo con React, Next.js y TypeScript sobre backends .NET/C# y SQL Server, integrando servicios AWS, testing y CI/CD. Combino ingeniería de producto con desarrollo asistido por IA, automatización y optimización de flujos de trabajo.",
+    "availability": {
+      "status": "pending",
+      "value": null,
+      "placeholder": "[PENDIENTE: disponibilidad y tipos de oportunidad buscados]"
+    },
+    "bioLong": {
+      "status": "pending",
+      "value": null,
+      "placeholder": "[PENDIENTE: historia personal, motivaciones e intereses]"
+    },
+    "avatars": {
+      "hero": {
+        "status": "verified",
+        "src": "/avatar/axel-chibi.png",
+        "alt": "Avatar chibi de Axel saludando"
+      },
+      "programming": {
+        "status": "verified",
+        "src": "/avatar/axel-chibi-programming.png",
+        "alt": "Avatar chibi de Axel programando en su escritorio"
+      }
+    }
+  },
+  "skills": [
+    {
+      "group": "Frontend",
+      "status": "verified",
+      "items": ["React", "Next.js", "TypeScript", "JavaScript ES6+", "Redux", "React Native", "Tailwind CSS", "Bootstrap", "HTML5", "CSS3", "Storybook"]
+    },
+    {
+      "group": "Backend y datos",
+      "status": "verified",
+      "items": ["C#", ".NET / .NET Core", "APIs REST", "Microservicios", "Entity Framework Core", "SQL Server", "MySQL"]
+    },
+    {
+      "group": "Cloud y DevOps",
+      "status": "verified",
+      "items": ["AWS S3", "AWS Amplify", "AWS Cognito", "AWS CodeCommit", "AWS CodeArtifact", "GitHub Actions", "GitHub Releases", "Git", "Bitbucket", "Jira"]
+    },
+    {
+      "group": "Testing y calidad",
+      "status": "verified",
+      "items": ["Vitest", "React Testing Library", "Optimización de performance", "SEO técnico", "UI/UX"]
+    },
+    {
+      "group": "Datos e IA",
+      "status": "verified",
+      "items": ["GitHub Copilot", "Cursor", "Google Gemini", "NotebookLM", "Pandas", "scikit-learn"]
+    },
+    {
+      "group": "Metodologías",
+      "status": "verified",
+      "items": ["Scrum", "Agile", "Trabajo con equipos distribuidos"]
+    }
+  ],
+  "experience": [
+    {
+      "id": "oversoft",
+      "status": "verified",
+      "company": "Oversoft",
+      "role": "Desarrollador Full Stack",
+      "startDate": "2022-11",
+      "endDate": null,
+      "current": true,
+      "context": "Proveedor de sistemas de gestión para concesionarios e importadoras de vehículos. Según datos de la empresa: 500 clientes y presencia en 7 países de Latinoamérica.",
+      "highlights": [
+        "Desarrollo y mantenimiento de una plataforma de gestión y e-commerce de vehículos con foco en estabilidad y escalabilidad.",
+        "Migración de módulos core a React, TypeScript y .NET con SQL Server.",
+        "Construcción de APIs REST en .NET/C# con Entity Framework Core.",
+        "Integración de AWS S3, Amplify, Cognito, CodeCommit y CodeArtifact.",
+        "Testing con Vitest y React Testing Library en equipos Scrum de 5 a 8 personas.",
+        "Creación de componentes reutilizables, optimización frontend y adopción de Copilot y Cursor."
+      ],
+      "metrics": {
+        "status": "pending",
+        "placeholder": "[PENDIENTE: resultados medibles y autorizados para publicar]"
+      }
+    },
+    {
+      "id": "aol-ideas",
+      "status": "verified",
+      "company": "AOL Ideas",
+      "role": "Desarrollador de Software",
+      "startDate": "2022-04",
+      "endDate": "2022-10",
+      "current": false,
+      "highlights": [
+        "Desarrollo de aplicaciones web y móviles con React, React Native y TypeScript para clientes globales.",
+        "Integración de APIs REST y colaboración con equipos distribuidos en distintos husos horarios."
+      ],
+      "metrics": {
+        "status": "pending",
+        "placeholder": "[PENDIENTE: proyectos representativos y resultados]"
+      }
+    },
+    {
+      "id": "casa-del-audio",
+      "status": "verified",
+      "company": "Casa del Audio",
+      "role": "Operador E-commerce",
+      "startDate": "2022-01",
+      "endDate": "2022-03",
+      "current": false,
+      "highlights": [
+        "Administración de tienda online, catálogo, SEO y análisis con Google Analytics y SEMrush.",
+        "Priorización del backlog junto al equipo de desarrollo."
+      ]
+    },
+    {
+      "id": "trust-digital-producer",
+      "status": "verified",
+      "company": "Trust Digital Producer",
+      "role": "Desarrollador Web",
+      "startDate": "2021-01",
+      "endDate": "2021-12",
+      "current": false,
+      "highlights": [
+        "Desarrollo y mantenimiento de landing pages responsivas con HTML, CSS, JavaScript, React, Bootstrap y Tailwind CSS.",
+        "Propuesta y ejecución de rediseños para mejorar la experiencia de usuario."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "discnativepro",
+      "status": "verified",
+      "featured": true,
+      "title": "DiscNativePro",
+      "category": ["Desktop", "IA", "Open Source"],
+      "summary": "Software de DJ open source y multiplataforma con audio de baja latencia y matching armónico asistido por IA.",
+      "technologies": ["C++20", "JUCE"],
+      "features": [
+        "Aplicación para macOS, Windows y Linux.",
+        "Matching armónico asistido por IA mediante Gemini, Claude, OpenAI y DeepSeek.",
+        "Claves cifradas localmente y fallback offline.",
+        "Builds automatizados para Linux y Windows con GitHub Actions.",
+        "Publicación de releases y autoactualizaciones mediante GitHub Releases."
+      ],
+      "links": {
+        "demo": "https://discnativepro.dev.ar",
+        "repository": "https://github.com/axel-molina/DiscNativePro"
+      },
+      "metrics": [
+        {
+          "label": "Estrellas en GitHub",
+          "value": "81",
+          "status": "verify_before_publish"
+        },
+        {
+          "label": "Latencia",
+          "value": "< 3 ms",
+          "status": "verify_before_publish"
+        },
+        {
+          "label": "Versión",
+          "value": "1.6",
+          "status": "verify_before_publish"
+        }
+      ],
+      "media": {
+        "status": "pending",
+        "placeholder": "[PENDIENTE: captura principal, galería y video de 6–10 segundos]"
+      },
+      "caseStudy": {
+        "status": "pending",
+        "placeholder": "[PENDIENTE: año, arquitectura, desafíos, decisiones y contribución específica]"
+      }
+    },
+    {
+      "slug": "aprendeguitarra",
+      "status": "verified",
+      "featured": true,
+      "title": "AprendeGuitarra",
+      "category": ["Full Stack", "E-learning"],
+      "summary": "Plataforma interactiva de aprendizaje musical con currícula progresiva, tablaturas y evaluación de habilidades.",
+      "technologies": ["Next.js", "AlphaTab"],
+      "features": [
+        "Currícula de 13 niveles.",
+        "Reproductor de tablaturas interactivas con AlphaTab.",
+        "Metrónomo sincronizado con evaluación de habilidades.",
+        "SEO técnico con datos estructurados Course y EducationalOrganization.",
+        "Optimización de imágenes y fuentes."
+      ],
+      "links": {
+        "demo": "https://aprendeguitarra.site",
+        "repository": null
+      },
+      "media": {
+        "status": "pending",
+        "placeholder": "[PENDIENTE: capturas desktop/mobile y video demostrativo]"
+      },
+      "caseStudy": {
+        "status": "pending",
+        "placeholder": "[PENDIENTE: año, rol, arquitectura, desafíos, resultados y repositorio público si existe]"
+      }
+    },
+    {
+      "slug": "gamecollab",
+      "status": "verified",
+      "featured": false,
+      "title": "GameCollab",
+      "category": ["Red social", "Colaboración"],
+      "summary": "Red social para conectar desarrolladores, artistas, músicos y diseñadores mediante proyectos y roles de colaboración.",
+      "technologies": ["Supabase", "PostgreSQL", "Supabase Storage"],
+      "features": [
+        "Perfiles, proyectos y publicaciones multimedia.",
+        "Postulación a roles de colaboración.",
+        "Autenticación, almacenamiento y feed con Supabase."
+      ],
+      "links": {
+        "demo": null,
+        "repository": "https://github.com/axel-molina/game-collab-app"
+      },
+      "media": {
+        "status": "pending",
+        "placeholder": "[PENDIENTE: capturas y video]"
+      },
+      "caseStudy": {
+        "status": "pending",
+        "placeholder": "[PENDIENTE: stack frontend, año, estado, demo, arquitectura y resultados]"
+      }
+    },
+    {
+      "slug": "alto-bondi",
+      "status": "verified",
+      "featured": false,
+      "title": "Alto Bondi",
+      "category": ["Game", "Multiplayer"],
+      "summary": "Simulador de conducción multijugador local 1 vs 1 en pantalla dividida, finalista de la Game Jam de la Ciudad de Buenos Aires.",
+      "technologies": ["Unity"],
+      "features": [
+        "Conducción competitiva 1 vs 1 en pantalla dividida.",
+        "Build jugable entregada en cinco días.",
+        "Desarrollo como uno de los dos programadores del equipo.",
+        "Finalista de la Game Jam de la Ciudad de Buenos Aires, ADVA."
+      ],
+      "links": {
+        "demo": "https://oslothlas.itch.io/alto-bondi",
+        "repository": null
+      },
+      "media": {
+        "status": "pending",
+        "placeholder": "[PENDIENTE: capturas y gameplay]"
+      },
+      "caseStudy": {
+        "status": "pending",
+        "placeholder": "[PENDIENTE: versión de Unity, año, contribuciones específicas y desafíos]"
+      }
+    }
+  ],
+  "aiWorkflow": {
+    "headline": "La IA multiplica la ejecución; el criterio de ingeniería mantiene el control.",
+    "verifiedTools": ["GitHub Copilot", "Cursor", "Google Gemini", "NotebookLM"],
+    "stages": [
+      {
+        "id": "discover",
+        "label": "Descubrir",
+        "purpose": "Comprender el problema, el contexto y las restricciones antes de generar soluciones.",
+        "evidence": {
+          "status": "pending",
+          "placeholder": "[PENDIENTE: ejemplo real de discovery asistido]"
+        }
+      },
+      {
+        "id": "specify",
+        "label": "Especificar",
+        "purpose": "Convertir objetivos en criterios de aceptación, límites y artefactos accionables.",
+        "evidence": {
+          "status": "pending",
+          "placeholder": "[PENDIENTE: especificación o brief real]"
+        }
+      },
+      {
+        "id": "plan",
+        "label": "Planificar",
+        "purpose": "Dividir el trabajo, identificar dependencias y seleccionar agentes o herramientas.",
+        "evidence": {
+          "status": "pending",
+          "placeholder": "[PENDIENTE: plan o descomposición real]"
+        }
+      },
+      {
+        "id": "build",
+        "label": "Construir",
+        "purpose": "Coordinar implementación asistida y generación de recursos manteniendo decisiones explícitas.",
+        "evidence": {
+          "status": "pending",
+          "placeholder": "[PENDIENTE: IDE, skill, MCP u orquestación utilizada]"
+        }
+      },
+      {
+        "id": "verify",
+        "label": "Verificar",
+        "purpose": "Revisar código, ejecutar pruebas y comprobar seguridad, accesibilidad y criterios de aceptación.",
+        "evidence": {
+          "status": "pending",
+          "placeholder": "[PENDIENTE: ejemplo de error detectado y validación]"
+        }
+      },
+      {
+        "id": "optimize",
+        "label": "Optimizar",
+        "purpose": "Medir y mejorar performance, calidad, coste y mantenibilidad.",
+        "evidence": {
+          "status": "pending",
+          "placeholder": "[PENDIENTE: comparación antes/después]"
+        }
+      },
+      {
+        "id": "deliver",
+        "label": "Entregar",
+        "purpose": "Automatizar releases, documentar decisiones y dejar el trabajo listo para evolucionar.",
+        "evidence": {
+          "status": "verified",
+          "reference": "DiscNativePro: builds y releases automatizados con GitHub Actions y GitHub Releases."
+        }
+      }
+    ],
+    "capabilities": [
+      {
+        "label": "IDEs agénticos",
+        "status": "pending",
+        "placeholder": "[PENDIENTE: herramientas y caso real]"
+      },
+      {
+        "label": "Skills personalizados",
+        "status": "pending",
+        "placeholder": "[PENDIENTE: skill creado, problema resuelto y enlace]"
+      },
+      {
+        "label": "Servidores MCP",
+        "status": "pending",
+        "placeholder": "[PENDIENTE: servidores utilizados y flujo habilitado]"
+      },
+      {
+        "label": "Orquestación de agentes",
+        "status": "pending",
+        "placeholder": "[PENDIENTE: roles, coordinación y controles humanos]"
+      },
+      {
+        "label": "Generación de recursos",
+        "status": "pending",
+        "placeholder": "[PENDIENTE: imágenes, video u otros recursos generados]"
+      },
+      {
+        "label": "Automatización y optimización",
+        "status": "verified",
+        "reference": "GitHub Actions en experiencia profesional y DiscNativePro; ampliar con un ejemplo agéntico."
+      }
+    ]
+  },
+  "certifications": [
+    {
+      "status": "verified",
+      "title": "Google AI Professional Certificate",
+      "issuer": "Google / Coursera",
+      "year": "2026",
+      "credentialUrl": {
+        "status": "pending",
+        "value": null
+      }
+    },
+    {
+      "status": "verified",
+      "title": "Scrum Fundamentals Certified",
+      "issuer": "SCRUMstudy",
+      "year": null,
+      "credentialUrl": {
+        "status": "pending",
+        "value": null
+      }
+    }
+  ],
+  "education": [
+    {
+      "status": "verified",
+      "title": "Tecnicatura Universitaria en Programación Informática",
+      "institution": "Universidad Nacional de Quilmes",
+      "period": "2020–2023",
+      "state": "Cursada"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Español",
+      "level": "Nativo",
+      "status": "verified"
+    },
+    {
+      "language": "Inglés",
+      "level": "A2",
+      "status": "verified"
+    }
+  ],
+  "launchChecks": {
+    "allPlaceholdersResolved": false,
+    "projectLinksVerified": false,
+    "metricsVerified": false,
+    "credentialLinksAdded": false,
+    "cvDownloadAdded": false,
+    "contactDestinationConfirmed": false,
+    "domainConfirmed": false,
+    "englishContentReviewed": false
+  }
+}

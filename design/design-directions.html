@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cuatro direcciones visuales para el portfolio 2027 de Axel Molina.">
+  <title>Axel Molina — Direcciones visuales</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23151426'/%3E%3Ctext x='32' y='39' text-anchor='middle' font-family='monospace' font-size='22' font-weight='700' fill='%23B9C6FF'%3EAM%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { color-scheme: dark; --ink:#151426; --paper:#F3F5F8; --focus:#B9C6FF; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:#0E0F18; color:#F7F7FB; font-family:"Manrope",sans-serif; }
+    h1,h2,h3,p { margin:0; }
+    img { display:block; max-width:100%; }
+    a { color:inherit; text-decoration:none; }
+    a:focus-visible { outline:3px solid var(--focus); outline-offset:4px; }
+    .icon { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+    .svg-library { position:absolute; width:0; height:0; overflow:hidden; }
+    .comparison-head { position:relative; z-index:20; display:grid; grid-template-columns:1fr auto; gap:24px; align-items:end; padding:24px clamp(18px,4vw,54px); border-bottom:1px solid #343444; background:#11121D; }
+    .comparison-kicker { display:block; margin-bottom:7px; color:#A7ABC0; font:500 .62rem "IBM Plex Mono",monospace; letter-spacing:.1em; text-transform:uppercase; }
+    .comparison-head h1 { font:700 clamp(1.25rem,2.4vw,2rem) "Syne",sans-serif; letter-spacing:-.04em; }
+    .comparison-head p { max-width:440px; color:#A7ABC0; font-size:.76rem; }
+    .comparison-nav { position:sticky; top:0; z-index:30; display:flex; gap:8px; padding:10px clamp(12px,3vw,36px); overflow-x:auto; border-bottom:1px solid #343444; background:rgba(14,15,24,.94); backdrop-filter:blur(16px); scrollbar-width:thin; }
+    .comparison-nav a { display:flex; align-items:center; gap:8px; flex:0 0 auto; min-height:44px; padding:8px 13px; border:1px solid #343444; border-radius:9px; color:#A7ABC0; font-size:.7rem; font-weight:700; transition:background 160ms ease,color 160ms ease,border-color 160ms ease; }
+    .comparison-nav a span { font:500 .58rem "IBM Plex Mono",monospace; }
+    .comparison-nav a:hover,.comparison-nav a[aria-current="true"] { border-color:#B9C6FF; background:#B9C6FF; color:#151426; }
+    .concept { position:relative; overflow:hidden; scroll-margin-top:66px; }
+    .concept-inner { position:relative; z-index:2; width:min(100%,1480px); min-height:720px; margin:auto; padding:clamp(24px,4.5vw,66px); }
+    .concept-label { display:flex; align-items:center; justify-content:space-between; gap:20px; margin-bottom:clamp(28px,4vw,48px); font:600 .64rem "IBM Plex Mono",monospace; letter-spacing:.08em; text-transform:uppercase; }
+    .concept-label strong { display:flex; align-items:center; gap:10px; font:inherit; }
+    .concept-label strong::before { content:""; width:22px; height:2px; background:currentColor; }
+    .concept-note { display:flex; justify-content:space-between; gap:24px; align-items:center; margin-top:30px; padding-top:18px; border-top:1px solid currentColor; font-size:.72rem; }
+    .concept-note strong { font-family:"IBM Plex Mono",monospace; font-size:.62rem; letter-spacing:.05em; text-transform:uppercase; }
+    .hero-copy { display:grid; gap:22px; align-content:center; }
+    .hero-eyebrow { font:600 .65rem "IBM Plex Mono",monospace; letter-spacing:.09em; text-transform:uppercase; }
+    .hero-title { font-size:clamp(3.1rem,6.2vw,6.6rem); line-height:.95; letter-spacing:-.065em; }
+    .hero-summary { max-width:630px; font-size:clamp(.9rem,1.2vw,1.05rem); line-height:1.75; }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+    .visual-button { display:inline-flex; align-items:center; justify-content:center; gap:9px; min-height:46px; padding:11px 17px; font-size:.76rem; font-weight:700; }
+    .hero-stack { display:flex; flex-wrap:wrap; gap:8px 18px; font:500 .6rem "IBM Plex Mono",monospace; text-transform:uppercase; }
+    .avatar { position:relative; z-index:2; max-width:none; object-fit:contain; }
+
+    .workbench { background:#151426; color:#F7F7FB; }
+    .workbench::before { content:""; position:absolute; inset:0; background-image:linear-gradient(rgba(185,198,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(185,198,255,.045) 1px,transparent 1px); background-size:52px 52px; }
+    .workbench .concept-label { color:#B9C6FF; }
+    .workbench .concept-note { color:#A7ABC0; border-color:#3A3851; }
+    .workbench-grid { display:grid; grid-template-columns:minmax(0,1.08fr) minmax(350px,.92fr); gap:clamp(30px,5vw,70px); align-items:center; }
+    .workbench .hero-title { font-family:"Syne",sans-serif; }
+    .workbench .hero-title span { display:block; }
+    .workbench .hero-title .lavender { display:inline; color:#B9C6FF; }
+    .workbench .hero-title .coral { display:inline; color:#FF9D7E; }
+    .workbench .hero-summary { color:#A7ABC0; }
+    .workbench .visual-button:first-child { border-radius:10px; background:#B9C6FF; color:#151426; }
+    .workbench .visual-button:last-child { border:1px solid #3A3851; border-radius:10px; }
+    .workbench .hero-stack { color:#A7ABC0; }
+    .workbench-console { position:relative; height:510px; overflow:hidden; border:1px solid #3A3851; border-radius:38px; background:#201F35; box-shadow:0 28px 70px rgba(7,6,20,.3); }
+    .workbench-console::before { content:""; position:absolute; inset:60px 0 0; background-image:radial-gradient(rgba(185,198,255,.23) 1px,transparent 1px); background-size:19px 19px; }
+    .workbench-bar { position:absolute; top:0; right:0; left:0; z-index:4; display:flex; justify-content:space-between; padding:16px 18px; border-bottom:1px solid #3A3851; color:#A7ABC0; font:500 .58rem "IBM Plex Mono",monospace; }
+    .workbench-bar i { display:inline-block; width:7px; height:7px; margin-left:5px; border-radius:50%; background:#FF9D7E; }
+    .workbench-bar i:last-child { background:#B9C6FF; }
+    .workbench-orbit { position:absolute; top:100px; left:50%; width:340px; height:340px; border:1px solid rgba(185,198,255,.34); border-radius:50%; transform:translateX(-50%); }
+    .workbench-orbit::after { content:""; position:absolute; inset:56px; border:1px solid rgba(185,198,255,.18); border-radius:50%; background:rgba(185,198,255,.04); }
+    .workbench .avatar { position:absolute; bottom:-8px; left:50%; width:min(94%,440px); transform:translateX(-50%); }
+    .workbench-chip { position:absolute; z-index:4; padding:9px 11px; border:1px solid #3A3851; border-radius:10px; background:rgba(32,31,53,.9); color:#B9C6FF; font:500 .57rem "IBM Plex Mono",monospace; }
+    .workbench-chip.one { top:92px; left:16px; }
+    .workbench-chip.two { right:16px; bottom:22px; color:#69C6A4; }
+
+    .editorial { background:#EDF1F7; color:#121A2E; }
+    .editorial::after { content:"05+"; position:absolute; right:-.04em; bottom:-.17em; color:transparent; font:900 clamp(14rem,30vw,31rem) "Archivo",sans-serif; letter-spacing:-.12em; -webkit-text-stroke:1px rgba(32,67,214,.12); }
+    .editorial .concept-label { color:#2043D6; }
+    .editorial .concept-note { color:#536078; border-color:#AEB9CC; }
+    .editorial-grid { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(310px,.65fr); gap:clamp(30px,5vw,70px); align-items:stretch; }
+    .editorial .hero-copy { padding:clamp(20px,3vw,42px) 0; border-top:3px solid #121A2E; border-bottom:1px solid #AEB9CC; }
+    .editorial .hero-title { font-family:"Archivo",sans-serif; font-weight:900; text-transform:uppercase; letter-spacing:-.075em; }
+    .editorial .hero-title span { display:block; }
+    .editorial .hero-title .editorial-blue { color:#2043D6; }
+    .editorial .hero-summary { color:#536078; font-family:"DM Sans",sans-serif; }
+    .editorial .visual-button { border:2px solid #121A2E; border-radius:2px; }
+    .editorial .visual-button:first-child { background:#121A2E; color:#FFF; }
+    .editorial .visual-button:last-child { color:#121A2E; }
+    .editorial .hero-stack { color:#536078; }
+    .editorial-portrait { position:relative; min-height:500px; overflow:hidden; border:2px solid #121A2E; background:#2043D6; }
+    .editorial-portrait::before { content:"AXEL / FULL STACK"; position:absolute; top:22px; left:-32px; z-index:3; padding:7px 40px; background:#FF8C69; color:#121A2E; font:700 .58rem "IBM Plex Mono",monospace; transform:rotate(-90deg) translateX(-100%); transform-origin:left top; }
+    .editorial-portrait::after { content:"BUENOS AIRES\A 2027"; white-space:pre; position:absolute; top:20px; right:18px; color:#EDF1F7; text-align:right; font:500 .57rem/1.7 "IBM Plex Mono",monospace; }
+    .editorial .avatar { position:absolute; right:-7%; bottom:-2%; width:112%; filter:saturate(.88) contrast(1.02); }
+    .editorial-caption { position:absolute; right:0; bottom:0; left:0; z-index:4; display:flex; justify-content:space-between; padding:12px 15px; border-top:2px solid #121A2E; background:#EDF1F7; font:600 .56rem "IBM Plex Mono",monospace; }
+
+    .human { background:#DCD8F5; color:#27213A; }
+    .human::before { content:""; position:absolute; top:10%; right:-7%; width:45vw; height:45vw; border-radius:46% 54% 62% 38% / 44% 42% 58% 56%; background:#C2EDE2; transform:rotate(12deg); }
+    .human .concept-label { color:#6958B8; }
+    .human .concept-note { color:#655E78; border-color:rgba(39,33,58,.25); }
+    .human-grid { display:grid; grid-template-columns:minmax(320px,.82fr) minmax(0,1.18fr); gap:clamp(32px,6vw,90px); align-items:center; }
+    .human .hero-copy { order:2; }
+    .human .hero-title { font-family:"Bricolage Grotesque",sans-serif; font-weight:750; letter-spacing:-.07em; }
+    .human .hero-title span { display:block; }
+    .human .hero-title .human-coral { color:#E45F48; }
+    .human .hero-title .human-ia { display:inline-block; padding:0 .09em; border:3px solid #27213A; border-radius:50%; color:#6958B8; transform:rotate(-5deg); }
+    .human .hero-summary { color:#655E78; font-family:"DM Sans",sans-serif; }
+    .human .visual-button { border-radius:999px; }
+    .human .visual-button:first-child { background:#27213A; color:#FFF; }
+    .human .visual-button:last-child { border:1px solid rgba(39,33,58,.35); }
+    .human .hero-stack { color:#655E78; }
+    .human-portrait { position:relative; height:520px; }
+    .human-blob { position:absolute; inset:36px 4% 0; border:2px solid #27213A; border-radius:48% 52% 38% 62% / 54% 38% 62% 46%; background:#F28C74; transform:rotate(-4deg); }
+    .human-blob::after { content:""; position:absolute; inset:18px -16px -16px 18px; z-index:-1; border:2px solid #27213A; border-radius:inherit; }
+    .human .avatar { position:absolute; right:-2%; bottom:0; width:104%; height:100%; object-position:center bottom; }
+    .human-sticker { position:absolute; right:-4px; bottom:28px; z-index:4; max-width:150px; padding:12px 15px; border:2px solid #27213A; border-radius:16px; background:#FFF9EE; color:#27213A; font:700 .62rem/1.5 "IBM Plex Mono",monospace; transform:rotate(5deg); }
+
+    .runtime { background:#5146D8; color:#FFF9EA; }
+    .runtime::before { content:""; position:absolute; inset:0; opacity:.24; background-image:radial-gradient(#FFF9EA 1.3px,transparent 1.3px); background-size:15px 15px; }
+    .runtime::after { content:""; position:absolute; top:0; right:9%; width:70px; height:22px; background:#F6D64A; box-shadow:0 44px 0 #FF876F,0 88px 0 #FFF9EA; }
+    .runtime .concept-label { color:#F6D64A; font-family:"Space Mono",monospace; }
+    .runtime .concept-note { color:#E5DEFF; border-color:#A99FEA; }
+    .runtime-grid { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(320px,.8fr); gap:clamp(30px,5vw,68px); align-items:center; }
+    .runtime .hero-eyebrow { width:fit-content; padding:7px 10px; background:#F6D64A; color:#1B1830; font-family:"Space Mono",monospace; box-shadow:4px 4px 0 #1B1830; }
+    .runtime .hero-title { font-family:"Space Grotesk",sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:-.07em; text-shadow:4px 4px 0 rgba(27,24,48,.28); }
+    .runtime .hero-title span { display:block; }
+    .runtime .hero-title .runtime-yellow { display:inline; color:#F6D64A; }
+    .runtime .hero-title .runtime-coral { display:inline; color:#FFADA0; }
+    .runtime .hero-summary { color:#E5DEFF; font-family:"Space Grotesk",sans-serif; }
+    .runtime .visual-button { border:2px solid #1B1830; border-radius:0; font-family:"Space Mono",monospace; box-shadow:5px 5px 0 #1B1830; }
+    .runtime .visual-button:first-child { background:#F6D64A; color:#1B1830; }
+    .runtime .visual-button:last-child { background:#FFF9EA; color:#1B1830; }
+    .runtime .hero-stack { color:#FFF9EA; font-family:"Space Mono",monospace; }
+    .runtime-console { position:relative; height:510px; margin-top:18px; border:3px solid #1B1830; background:#FF876F; box-shadow:12px 12px 0 #1B1830; }
+    .runtime-console::before { content:""; position:absolute; inset:52px 14px 14px; border:2px solid #1B1830; background:#6B60E8; }
+    .runtime-bar { position:absolute; top:0; right:0; left:0; z-index:4; display:flex; justify-content:space-between; padding:16px; border-bottom:3px solid #1B1830; background:#FFF9EA; color:#1B1830; font:700 .57rem "Space Mono",monospace; }
+    .runtime .avatar { position:absolute; right:-5%; bottom:0; width:110%; height:94%; object-position:center bottom; }
+    .runtime-level { position:absolute; bottom:18px; left:18px; z-index:5; padding:8px 10px; border:2px solid #1B1830; background:#F6D64A; color:#1B1830; font:700 .57rem "Space Mono",monospace; box-shadow:3px 3px 0 #1B1830; }
+
+    @media (max-width:900px) {
+      .comparison-head { grid-template-columns:1fr; gap:10px; }
+      .concept-inner { min-height:0; }
+      .workbench-grid,.editorial-grid,.human-grid,.runtime-grid { grid-template-columns:1fr; }
+      .human .hero-copy { order:0; }
+      .workbench-console,.editorial-portrait,.human-portrait,.runtime-console { width:min(100%,520px); height:470px; min-height:0; margin-inline:auto; }
+      .editorial-portrait { min-height:470px; }
+      .hero-title { font-size:clamp(3.2rem,10vw,5.6rem); }
+    }
+    @media (max-width:560px) {
+      .comparison-head { padding:20px 18px; }
+      .comparison-head p { font-size:.7rem; }
+      .concept-inner { padding:26px 18px 34px; }
+      .concept-label { align-items:flex-start; font-size:.55rem; }
+      .concept-label > span { display:none; }
+      .hero-title { font-size:clamp(2.85rem,13.8vw,4.3rem); }
+      .hero-actions { display:grid; grid-template-columns:1fr; }
+      .visual-button { width:100%; }
+      .workbench-console,.editorial-portrait,.human-portrait,.runtime-console { height:400px; min-height:0; }
+      .workbench-chip.one { top:76px; }
+      .workbench-orbit { width:280px; height:280px; }
+      .human-sticker { right:0; bottom:18px; }
+      .concept-note { align-items:flex-start; flex-direction:column; gap:8px; }
+      .runtime-console { box-shadow:7px 7px 0 #1B1830; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      html { scroll-behavior:auto; }
+      *,*::before,*::after { transition-duration:.01ms!important; }
+    }
+  </style>
+</head>
+<body>
+  <svg class="svg-library" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/></symbol>
+  </svg>
+
+  <header class="comparison-head">
+    <div><span class="comparison-kicker">Portfolio 2027 / Exploración visual</span><h1>Cuatro formas de presentar a Axel.</h1></div>
+    <p>Una sola sección por dirección. El mismo contenido, cuatro personalidades. Elegí A, B, C o D para continuar.</p>
+  </header>
+  <nav class="comparison-nav" aria-label="Comparar direcciones visuales">
+    <a href="#workbench" aria-current="true"><span>A</span>Workbench</a>
+    <a href="#editorial"><span>B</span>Editorial</a>
+    <a href="#human"><span>C</span>Human Interface</a>
+    <a href="#runtime"><span>D</span>Creative Runtime</a>
+  </nav>
+
+  <main>
+    <section class="concept workbench" id="workbench" aria-labelledby="workbench-title">
+      <div class="concept-inner">
+        <div class="concept-label"><strong>A / Engineering Workbench</strong><span>Ingeniería · IA · precisión</span></div>
+        <div class="workbench-grid">
+          <div class="hero-copy">
+            <span class="hero-eyebrow">Axel Molina · Full Stack Developer</span>
+            <h2 class="hero-title" id="workbench-title"><span>Código para</span><span>el <span class="lavender">producto.</span></span><span><span class="coral">IA</span> para el proceso.</span></h2>
+            <p class="hero-summary">Más de cinco años construyendo software con React, Next.js, TypeScript y .NET. Combino ingeniería de producto con IA aplicada para trabajar mejor, no solo más rápido.</p>
+            <div class="hero-actions"><span class="visual-button">Explorar proyectos <svg class="icon"><use href="#arrow"/></svg></span><span class="visual-button"><svg class="icon"><use href="#download"/></svg>Descargar CV</span></div>
+            <div class="hero-stack"><span>React / Next.js / .NET</span><span>AI-Augmented Engineering</span></div>
+          </div>
+          <div class="workbench-console">
+            <div class="workbench-bar"><span>axel / workbench</span><span><i></i><i></i></span></div>
+            <div class="workbench-orbit"></div>
+            <img class="avatar" src="/Users/axelivanmolina/Documents/Documentos - MacBook Air de Axel/github/Portafolio2027/public/avatar/axel-chibi-cutout.png" alt="Avatar chibi de Axel saludando">
+            <span class="workbench-chip one">product + engineering</span><span class="workbench-chip two">human in the loop</span>
+          </div>
+        </div>
+        <div class="concept-note"><strong>Elegí A si buscás</strong><span>Una identidad técnica y actual, con la consola de AI Workflow como recurso distintivo.</span></div>
+      </div>
+    </section>
+
+    <section class="concept editorial" id="editorial" aria-labelledby="editorial-title">
+      <div class="concept-inner">
+        <div class="concept-label"><strong>B / Precision Editorial</strong><span>Claridad · criterio · seniority</span></div>
+        <div class="editorial-grid">
+          <div class="hero-copy">
+            <span class="hero-eyebrow">Axel Molina · Full Stack Developer</span>
+            <h2 class="hero-title" id="editorial-title"><span>Código para</span><span>el producto.</span><span class="editorial-blue">IA para</span><span class="editorial-blue">el proceso.</span></h2>
+            <p class="hero-summary">Más de cinco años construyendo software con React, Next.js, TypeScript y .NET. Combino ingeniería de producto con IA aplicada para trabajar mejor, no solo más rápido.</p>
+            <div class="hero-actions"><span class="visual-button">Explorar proyectos <svg class="icon"><use href="#arrow"/></svg></span><span class="visual-button"><svg class="icon"><use href="#download"/></svg>Descargar CV</span></div>
+            <div class="hero-stack"><span>React / Next.js / .NET</span><span>AI-Augmented Engineering</span></div>
+          </div>
+          <div class="editorial-portrait">
+            <img class="avatar" src="/Users/axelivanmolina/Documents/Documentos - MacBook Air de Axel/github/Portafolio2027/public/avatar/axel-chibi-cutout.png" alt="Avatar chibi de Axel saludando">
+            <div class="editorial-caption"><span>PROFILE / AXEL</span><span>5+ YEARS</span></div>
+          </div>
+        </div>
+        <div class="concept-note"><strong>Elegí B si buscás</strong><span>La opción más directa para reclutadores: contundente, editorial y fácil de escanear.</span></div>
+      </div>
+    </section>
+
+    <section class="concept human" id="human" aria-labelledby="human-title">
+      <div class="concept-inner">
+        <div class="concept-label"><strong>C / Human Interface</strong><span>Producto · cercanía · criterio</span></div>
+        <div class="human-grid">
+          <div class="human-portrait">
+            <div class="human-blob"></div>
+            <img class="avatar" src="/Users/axelivanmolina/Documents/Documentos - MacBook Air de Axel/github/Portafolio2027/public/avatar/axel-chibi-cutout.png" alt="Avatar chibi de Axel saludando">
+            <span class="human-sticker">Tecnología con criterio humano.</span>
+          </div>
+          <div class="hero-copy">
+            <span class="hero-eyebrow">Axel Molina · Full Stack Developer</span>
+            <h2 class="hero-title" id="human-title"><span>Código para</span><span>el <span class="human-coral">producto.</span></span><span><span class="human-ia">IA</span> para el proceso.</span></h2>
+            <p class="hero-summary">Más de cinco años construyendo software con React, Next.js, TypeScript y .NET. Combino ingeniería de producto con IA aplicada para trabajar mejor, no solo más rápido.</p>
+            <div class="hero-actions"><span class="visual-button">Explorar proyectos <svg class="icon"><use href="#arrow"/></svg></span><span class="visual-button"><svg class="icon"><use href="#download"/></svg>Descargar CV</span></div>
+            <div class="hero-stack"><span>React / Next.js / .NET</span><span>AI-Augmented Engineering</span></div>
+          </div>
+        </div>
+        <div class="concept-note"><strong>Elegí C si buscás</strong><span>Una presencia más cercana y flexible, donde el avatar y el producto comparten protagonismo.</span></div>
+      </div>
+    </section>
+
+    <section class="concept runtime" id="runtime" aria-labelledby="runtime-title">
+      <div class="concept-inner">
+        <div class="concept-label"><strong>D / Creative Runtime</strong><span>Chibi · código · personalidad</span></div>
+        <div class="runtime-grid">
+          <div class="hero-copy">
+            <span class="hero-eyebrow">Axel Molina · Full Stack Developer</span>
+            <h2 class="hero-title" id="runtime-title"><span>Código para</span><span>el <span class="runtime-yellow">producto.</span></span><span><span class="runtime-coral">IA</span> para el proceso.</span></h2>
+            <p class="hero-summary">Más de cinco años construyendo software con React, Next.js, TypeScript y .NET. Combino ingeniería de producto con IA aplicada para trabajar mejor, no solo más rápido.</p>
+            <div class="hero-actions"><span class="visual-button">Explorar proyectos <svg class="icon"><use href="#arrow"/></svg></span><span class="visual-button"><svg class="icon"><use href="#download"/></svg>Descargar CV</span></div>
+            <div class="hero-stack"><span>React / Next.js / .NET</span><span>AI-Augmented Engineering</span></div>
+          </div>
+          <div class="runtime-console">
+            <div class="runtime-bar"><span>PLAYER: AXEL</span><span>CLASS: FULL STACK</span></div>
+            <img class="avatar" src="/Users/axelivanmolina/Documents/Documentos - MacBook Air de Axel/github/Portafolio2027/public/avatar/axel-chibi-cutout.png" alt="Avatar chibi de Axel saludando">
+            <span class="runtime-level">LEVEL 05+ / AI POWER</span>
+          </div>
+        </div>
+        <div class="concept-note"><strong>Elegí D si buscás</strong><span>La apuesta más memorable y arriesgada: un universo chibi con energía de videojuego.</span></div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const links = [...document.querySelectorAll('.comparison-nav a')];
+    const sections = [...document.querySelectorAll('.concept')];
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        const visible = entries.filter(entry => entry.isIntersecting).sort((a,b) => b.intersectionRatio - a.intersectionRatio)[0];
+        if (!visible) return;
+        links.forEach(link => link.setAttribute('aria-current', String(link.getAttribute('href') === `#${visible.target.id}`)));
+      }, { rootMargin:'-20% 0px -55%', threshold:[0,.2,.5] });
+      sections.forEach(section => observer.observe(section));
+    }
+  </script>
+</body>
+</html>
