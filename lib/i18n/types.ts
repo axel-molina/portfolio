@@ -34,7 +34,6 @@ export type WorkflowStage = {
   number: number;
   label: string;
   purpose: string;
-  verified?: boolean;
 };
 
 export type AiCapability = {
@@ -118,7 +117,6 @@ export type Dictionary = {
     nav: { brandCta: string; open: string; close: string; navAria: string; mobileAria: string };
     footer: { aria: string; copy: string };
     toTop: string;
-    aiVerified: string;
     hero: {
       greet: string;
       titleBefore: string;

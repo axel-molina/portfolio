@@ -321,7 +321,6 @@ export const es: Dictionary = {
         number: 7,
         label: "Entregar",
         purpose: "Automatizar releases, documentar decisiones y dejar el trabajo listo para evolucionar.",
-        verified: true,
       },
     ],
     caseTitle: "Entrega automatizada en DiscNativePro",
@@ -424,7 +423,6 @@ export const es: Dictionary = {
     },
     footer: { aria: "Pie", copy: "© 2027 Axel Molina. Hecho con código e IA." },
     toTop: "Volver arriba",
-    aiVerified: "Caso real",
     hero: {
       greet: "Hola, soy Axel",
       titleBefore: "Construyendo ",

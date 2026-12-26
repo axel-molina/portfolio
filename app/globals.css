@@ -1406,17 +1406,6 @@ section::before {
   margin-top: 6px;
 }
 
-.wf-verified {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: #062b1c;
-  background: var(--ok);
-  padding: 3px 10px;
-  border-radius: var(--r-pill);
-}
-
 .ia-case {
   margin-top: 20px;
   background: linear-gradient(135deg, rgba(255, 77, 46, 0.12), rgba(255, 179, 71, 0.06));

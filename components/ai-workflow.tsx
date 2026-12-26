@@ -30,7 +30,6 @@ function WorkflowStage({ stage }: { stage: WorkflowStageData }) {
         <div>
           <h3>
             {stage.label}
-            {stage.verified ? <span className="wf-verified">{dict.ui.aiVerified}</span> : null}
           </h3>
           <p>{stage.purpose}</p>
         </div>
