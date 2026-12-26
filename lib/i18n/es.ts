@@ -467,9 +467,6 @@ export const es: Dictionary = {
     },
     contact: {
       eyebrow: "Contacto",
-      titleBefore: "Hablemos de tu ",
-      titleHighlight: "próximo producto",
-      titleAfter: ".",
       sub: "Disponible para oportunidades full stack y proyectos con IA aplicada. Respondido desde Buenos Aires.",
       labels: { email: "Email", linkedin: "LinkedIn", github: "GitHub", location: "Ubicación" },
       values: { linkedin: "/in/axelmolina-dev", github: "@axel-molina", location: "Buenos Aires, Argentina" },

@@ -157,9 +157,6 @@ export type Dictionary = {
     };
     contact: {
       eyebrow: string;
-      titleBefore: string;
-      titleHighlight: string;
-      titleAfter: string;
       sub: string;
       labels: { email: string; linkedin: string; github: string; location: string };
       values: { linkedin: string; github: string; location: string };

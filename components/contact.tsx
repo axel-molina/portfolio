@@ -135,11 +135,6 @@ export function Contact() {
                   <i />
                   {dict.ui.contact.eyebrow}
                 </span>
-                <h2 className="sec-title">
-                  {dict.ui.contact.titleBefore}
-                  <span className="hl">{dict.ui.contact.titleHighlight}</span>
-                  {dict.ui.contact.titleAfter}
-                </h2>
                 <p className="sec-sub">{dict.ui.contact.sub}</p>
               </motion.div>
               <motion.div className="contact-avatar-wrap" {...reveal(80)}>
