@@ -77,8 +77,8 @@ export function AiWorkflow() {
               className="avatar-prog"
               src={dict.aiWorkflow.avatar.src}
               alt={dict.aiWorkflow.avatar.alt}
-              width={1098}
-              height={1407}
+              width={1000}
+              height={1696}
               sizes="300px"
               loading="lazy"
             />

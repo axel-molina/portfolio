@@ -328,8 +328,8 @@ export const en: Dictionary = {
     caseBody:
       "Linux and Windows builds with GitHub Actions, release publishing and self-updates via GitHub Releases. The delivery stage, verified in a real open-source product.",
     avatar: {
-      src: "/avatar/axel-chibi-programming-cutout.png",
-      alt: "Chibi avatar of Axel programming at his desk",
+      src: "/avatar/axel-anime-programming-cutout.png",
+      alt: "Anime-style avatar of Axel programming at his desk",
     },
   },
   aiCapabilities: [
@@ -403,16 +403,16 @@ export const en: Dictionary = {
     { name: "English", level: "A2" },
   ],
   heroAvatar: {
-    src: "/avatar/axel-chibi-cutout.png",
-    alt: "Chibi avatar of Axel Molina waving",
-    width: 958,
-    height: 1570,
+    src: "/avatar/axel-anime-cutout.png",
+    alt: "Anime-style avatar of Axel Molina standing",
+    width: 928,
+    height: 1908,
   },
   contactAvatar: {
-    src: "/avatar/axel-chibi-contact-cutout.png",
-    alt: "Chibi avatar of Axel Molina holding a contact envelope",
-    width: 1072,
-    height: 1645,
+    src: "/avatar/axel-anime-contact-cutout.png",
+    alt: "Anime-style avatar of Axel Molina on a call",
+    width: 1000,
+    height: 1874,
   },
   ui: {
     nav: {
