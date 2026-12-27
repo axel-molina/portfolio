@@ -111,6 +111,7 @@ export function Contact() {
       const data = (await response.json().catch(() => null)) as {
         success?: string | boolean;
       } | null;
+      // FormSubmit's AJAX endpoint returns success as the string "true", not a boolean.
       if (response.ok && (data?.success === true || data?.success === "true")) {
         setForm({ name: "", email: "", message: "", company: "" });
         showToast(dict.ui.toast.sent);
@@ -260,6 +261,8 @@ export function Contact() {
                 }
               />
             </div>
+            {/* Honeypot: kept renderable off-screen (see .hp in globals.css) so
+                bots fill it; handleSubmit discards the submission if company is set. */}
             <input
               className="hp"
               type="text"

@@ -27,6 +27,8 @@ export function SiteHeader() {
       setScrolled(y > 24);
       let current: string | null = null;
       for (const section of sections) {
+        // 120 = --nav-h (72) plus the section top padding; keep in sync with
+        // the scroll-margin-top on section in globals.css.
         if (section.element.getBoundingClientRect().top <= 120) {
           current = section.href;
         }

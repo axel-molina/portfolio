@@ -1,4 +1,6 @@
+/* tokens */
 :root {
+  color-scheme: dark;
   --bg: #0b0605;
   --bg-2: #120a07;
   --surface: #1a100c;
@@ -6,6 +8,7 @@
   --surface-3: #2b1b14;
   --line: #3a241c;
   --line-2: #543226;
+  --line-strong: #8a5c48;
   --ink: #f6ede7;
   --muted: #c0aca1;
   --muted-2: #93806f;
@@ -33,6 +36,7 @@
   --shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7);
 }
 
+/* base reset */
 *,
 *::before,
 *::after {
@@ -98,6 +102,12 @@ button {
   color: var(--ink);
 }
 
+::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+/* scrollbar */
 ::-webkit-scrollbar {
   width: 10px;
 }
@@ -116,6 +126,7 @@ button {
   background: var(--ember-2);
 }
 
+/* layout and helpers */
 .container {
   max-width: var(--container);
   margin-inline: auto;
@@ -310,7 +321,7 @@ button {
 .nav-burger {
   display: none;
   background: none;
-  border: 1px solid var(--line);
+  border: 1px solid var(--line-strong);
   border-radius: var(--r-sm);
   width: 44px;
   height: 44px;
@@ -333,11 +344,11 @@ button {
 .lang-switch {
   display: inline-flex;
   align-items: center;
-  gap: 2px;
+  gap: 4px;
   background: var(--surface-2);
-  border: 1px solid var(--line);
+  border: 1px solid var(--line-strong);
   border-radius: var(--r-pill);
-  padding: 3px;
+  padding: 2px;
 }
 
 .lang-switch a {
@@ -347,9 +358,12 @@ button {
   letter-spacing: 0.06em;
   color: var(--muted);
   text-decoration: none;
-  padding: 5px 11px;
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
   border-radius: var(--r-pill);
   line-height: 1;
+  min-height: 28px;
   transition: color 0.2s var(--ease);
 }
 
@@ -359,7 +373,7 @@ button {
 
 .lang-switch a.active {
   color: #240a04;
-  background: var(--grad);
+  background: var(--ember);
 }
 
 .mobile-menu {
@@ -418,7 +432,7 @@ button {
 
 .btn-primary {
   color: #240a04;
-  background: var(--grad);
+  background: var(--ember);
   box-shadow: 0 14px 34px -12px rgba(255, 77, 46, 0.65);
 }
 
@@ -434,7 +448,7 @@ button {
 .btn-ghost {
   color: var(--ember-2);
   background: transparent;
-  border: 1px solid var(--line-2);
+  border: 1px solid var(--line-strong);
 }
 
 .btn-ghost:hover {
@@ -443,25 +457,10 @@ button {
   transform: translateY(-3px);
 }
 
-.btn-primary {
-  background-size: 160% 160%;
-  animation: btn-shimmer 6s ease-in-out infinite;
-}
-
 .btn:disabled {
   opacity: 0.65;
   cursor: progress;
   transform: none;
-}
-
-@keyframes btn-shimmer {
-  0%,
-  100% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
 }
 
 /* section scaffolding */
@@ -596,8 +595,9 @@ section::before {
 }
 
 .hero h1 {
+  /* fallback clamp for browsers without container queries; the line below needs .hero-copy { container-type: inline-size } (line 595) */
   font-size: clamp(28px, 5.4vw, 66px);
-  /* 9.2em cubre la palabra más larga del titular sin partirla */
+  /* dividing by 9.2em fits the longest headline word without splitting it */
   font-size: min(calc(100cqi / 9.2), 5.4vw, 66px);
   font-weight: 800;
   letter-spacing: -0.03em;
@@ -1275,7 +1275,7 @@ section::before {
   font-weight: 600;
   font-size: 14px;
   color: var(--ember-2);
-  border: 1px solid var(--line-2);
+  border: 1px solid var(--line-strong);
   padding: 9px 16px;
   border-radius: var(--r-sm);
   min-height: 44px;
@@ -1303,7 +1303,7 @@ section::before {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #240a04;
-  background: var(--grad);
+  background: var(--ember);
   padding: 5px 12px;
   border-radius: var(--r-pill);
 }
@@ -1387,7 +1387,7 @@ section::before {
 
 .wf-stage.lit .wf-num {
   color: #240a04;
-  background: var(--grad);
+  background: var(--ember);
   border-color: transparent;
 }
 
@@ -1535,7 +1535,7 @@ section::before {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #240a04;
-  background: var(--grad);
+  background: var(--ember);
   padding: 3px 9px;
   border-radius: var(--r-pill);
 }
@@ -1545,7 +1545,7 @@ section::before {
   font-size: 14px;
 }
 
-/* formation */
+/* formation (the .form-* classes are the education cards, not the contact form) */
 .form-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1719,11 +1719,12 @@ a.crow:hover {
 
 .crow button.copy {
   margin-left: auto;
+  flex-shrink: 0;
   background: none;
-  border: 1px solid var(--line-2);
+  border: 1px solid var(--line-strong);
   border-radius: var(--r-sm);
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   display: grid;
   place-items: center;
   cursor: pointer;
@@ -1765,7 +1766,7 @@ a.crow:hover {
 .field input,
 .field textarea {
   background: var(--bg-2);
-  border: 1px solid var(--line);
+  border: 1px solid var(--line-strong);
   border-radius: var(--r-sm);
   color: var(--ink);
   padding: 14px 16px;
@@ -1782,7 +1783,6 @@ a.crow:hover {
 
 .field input:focus,
 .field textarea:focus {
-  outline: none;
   border-color: var(--ember);
   box-shadow: 0 0 0 3px rgba(255, 77, 46, 0.18);
 }
@@ -1796,6 +1796,7 @@ a.crow:hover {
   color: var(--muted-2);
 }
 
+/* honeypot: off-screen instead of display:none so bots still fill it */
 .hp {
   position: absolute;
   left: -9999px;
@@ -1844,6 +1845,7 @@ footer .container {
   font-size: 13px;
 }
 
+/* to top */
 .to-top {
   position: fixed;
   right: 22px;
@@ -1852,7 +1854,7 @@ footer .container {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  border: 1px solid var(--line-2);
+  border: 1px solid var(--line-strong);
   background: rgba(34, 21, 16, 0.9);
   backdrop-filter: blur(8px);
   color: var(--ember-2);
@@ -1860,15 +1862,25 @@ footer .container {
   place-items: center;
   cursor: pointer;
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
   transform: translateY(12px);
-  transition: opacity 0.3s, transform 0.3s var(--ease);
+  transition: opacity 0.3s, transform 0.3s var(--ease), border-color 0.2s;
 }
 
 .to-top.show {
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
   transform: none;
+}
+
+.to-top:hover {
+  border-color: var(--ember);
+}
+
+.to-top:active {
+  transform: scale(0.94);
 }
 
 .to-top svg {
@@ -1924,6 +1936,7 @@ footer .container {
   pointer-events: none;
 }
 
+/* not found */
 .notfound {
   min-height: 100vh;
   display: flex;
@@ -1939,6 +1952,7 @@ footer .container {
   margin-top: 28px;
 }
 
+/* responsive: tablet and down */
 @media (max-width: 960px) {
   .nav-links {
     display: none;
@@ -2025,6 +2039,7 @@ footer .container {
   }
 }
 
+/* responsive: phone and down */
 @media (max-width: 600px) {
   .skills-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -2057,8 +2072,48 @@ footer .container {
   .project .cover {
     height: 188px;
   }
+
+  .lang-switch a {
+    min-height: 44px;
+    padding: 0 14px;
+  }
 }
 
+/* narrow phones: keep the nav row inside the viewport */
+@media (max-width: 380px) {
+  .nav .container {
+    gap: 12px;
+  }
+
+  .brand {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .nav-actions {
+    flex-shrink: 0;
+    gap: 8px;
+  }
+}
+
+/* forced colors: gradient and transparent-fill text must stay legible */
+@media (forced-colors: active) {
+  .hero h1 .hl,
+  .btn-primary,
+  .lang-switch a.active,
+  .project .featured,
+  .cap-badge,
+  .wf-stage.lit .wf-num {
+    forced-color-adjust: none;
+    color: CanvasText;
+    -webkit-text-fill-color: CanvasText;
+    background: none;
+    border: 1px solid CanvasText;
+  }
+}
+
+/* reduced motion */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

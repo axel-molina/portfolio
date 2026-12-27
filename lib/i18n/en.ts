@@ -4,7 +4,7 @@ export const en: Dictionary = {
   meta: {
     title: "Axel Molina · Full Stack Developer",
     description:
-      "Axel Molina's portfolio, a Full Stack Developer with over five years building digital products with React, Next.js, TypeScript and .NET, powered by AI, custom skills, MCP servers and agent orchestration.",
+      "Axel Molina builds web products end to end: React, Next.js and TypeScript on .NET, plus custom skills, MCP servers and agent orchestration. Buenos Aires.",
     keywords: [
       "Axel Molina",
       "Full Stack Developer",
@@ -32,7 +32,7 @@ export const en: Dictionary = {
     cv: "/cv/Axel-Molina-CV.pdf",
     experienceYears: "5+",
     summary:
-      "Full Stack Developer with over five years building digital experiences with React, Next.js, TypeScript and .NET, powered by AI, custom skills, MCP servers and agent orchestration.",
+      "Full Stack Developer with over five years building digital products with React, Next.js, TypeScript and .NET. I also build custom skills, wire up MCP servers and orchestrate agents.",
   },
   navigation: [
     { href: "#sobre-mi", label: "About" },
@@ -51,10 +51,10 @@ export const en: Dictionary = {
   ],
   about: {
     eyebrow: "About me",
-    titleBefore: "I turn ideas into ",
-    titleHighlight: "solid digital products",
-    titleAfter: ".",
-    body: "I'm a Full Stack Developer with an e-commerce background and a passion for seamless experiences. I work with React, Next.js and TypeScript on .NET/C# and SQL Server backends, integrating AWS, testing and CI/CD. I combine product engineering with agentic AI: I build custom skills, wire up MCP servers and orchestrate agents to optimize workflows.",
+    titleBefore: "Full stack on ",
+    titleHighlight: ".NET and React",
+    titleAfter: ", with the AI tooling wired in.",
+    body: "I'm a Full Stack Developer with an e-commerce background. I work with React, Next.js and TypeScript on .NET/C# and SQL Server backends, integrating AWS, testing and CI/CD. I combine product engineering with agentic AI: I build custom skills, wire up MCP servers and orchestrate agents to optimize workflows.",
     tags: ["React", "Next.js", "TypeScript", ".NET", "AWS", "Custom skills", "MCP", "Agent orchestration"],
     stats: {
       experience: "Experience",
@@ -224,7 +224,7 @@ export const en: Dictionary = {
       period: "Nov 2022 · Present",
       current: true,
       highlights: [
-        "Vehicle management and e-commerce platform focused on stability and scalability.",
+        "Vehicle management and e-commerce platform for the car market: vehicle records, purchase orders and internal tools.",
         "Migration of core modules to React, TypeScript and .NET with SQL Server; REST APIs with Entity Framework Core.",
         "Integration of AWS S3, Amplify, Cognito, CodeCommit and CodeArtifact; testing with Vitest and React Testing Library in Scrum teams.",
       ],
@@ -266,7 +266,7 @@ export const en: Dictionary = {
     titleHighlight: "judgment",
     titleAfter: " keeps control.",
     subtitle:
-      "A seven-stage flow where AI accelerates and engineering decides, powered by agentic IDEs, custom skills, MCP servers and agent orchestration. Tools verified in production:",
+      "A seven-stage flow where AI accelerates and engineering decides, using agentic IDEs, custom skills, MCP servers and agent orchestration. Tools I ship with:",
     tools: [
       "GitHub Copilot",
       "Cursor",
@@ -283,7 +283,7 @@ export const en: Dictionary = {
     capabilitiesTitleHighlight: "MCP",
     capabilitiesTitleAfter: " servers and agent orchestration.",
     capabilitiesSubtitle:
-      "I don't use AI just for autocomplete: I design tools and workflows so agents work with context, standards and controls.",
+      "I design the tools and workflows agents run inside, with the project's context and standards attached.",
     stages: [
       {
         number: 1,
@@ -325,7 +325,7 @@ export const en: Dictionary = {
     ],
     caseTitle: "Automated delivery in DiscNativePro",
     caseBody:
-      "Linux and Windows builds with GitHub Actions, release publishing and self-updates via GitHub Releases. The delivery stage, verified in a real open-source product.",
+      "Linux and Windows builds with GitHub Actions, release publishing and self-updates via GitHub Releases.",
     avatar: {
       src: "/avatar/axel-anime-programming-cutout.png",
       alt: "Anime-style avatar of Axel programming at his desk",
@@ -346,7 +346,7 @@ export const en: Dictionary = {
       badge: "MCP integration",
       featured: true,
       description:
-        "I connect agents to repositories, documentation, tools and data through MCP servers, reducing copy/paste while keeping the flow under control.",
+        "I connect agents to repositories, documentation, tools and data through MCP servers.",
     },
     {
       key: "orchestration",
@@ -359,14 +359,14 @@ export const en: Dictionary = {
       key: "ides",
       title: "Agentic IDEs",
       description:
-        "I work with agentic IDEs, persistent context and project memory to iterate faster without losing traceability.",
+        "I work with agentic IDEs, persistent context and project memory.",
     },
     {
       key: "resources",
       title: "Resource generation",
       badge: "AI assets",
       description:
-        "I generate and evaluate assets, prototypes and visual resources with AI before integrating them into the product.",
+        "I generate and evaluate prototypes and visual assets with AI before integrating them into the product.",
     },
     {
       key: "automation",
@@ -431,7 +431,7 @@ export const en: Dictionary = {
       roles: [
         ["Full Stack", "Developer"],
         ["Agentic AI", "Skills · MCP"],
-        ["Problem", "Solver"],
+        ["E-commerce", "to production"],
       ],
       ctaProjects: "View projects",
       ctaCv: "Download CV",
@@ -442,7 +442,7 @@ export const en: Dictionary = {
       titleBefore: "Selected ",
       titleHighlight: "projects",
       titleAfter: "",
-      sub: "Real products, open source and live demos. Each card links to the working project or its repository.",
+      sub: "Products in production, open source repos and live demos. Each card links to the running app or its repository.",
       featured: "Featured",
     },
     skills: {
@@ -454,16 +454,16 @@ export const en: Dictionary = {
     },
     experience: {
       eyebrow: "Career",
-      titleBefore: "Professional ",
-      titleHighlight: "experience",
-      titleAfter: "",
+      titleBefore: "What I shipped across ",
+      titleHighlight: "four teams",
+      titleAfter: ".",
       now: "Current",
     },
     formation: {
       eyebrow: "Education",
-      titleBefore: "Certifications and ",
-      titleHighlight: "education",
-      titleAfter: "",
+      titleBefore: "Two certificates and a ",
+      titleHighlight: "degree",
+      titleAfter: " in progress.",
     },
     contact: {
       eyebrow: "Contact",
@@ -491,7 +491,7 @@ export const en: Dictionary = {
       copyFallback: "Copy manually: {email}",
       fillAll: "Please fill in name, email and message.",
       badEmail: "Check the email format.",
-      sent: "Message sent. I'll get back to you shortly.",
+      sent: "Message sent. I'll reply by email.",
       sendError: "Couldn't send the message. Write me at {email}.",
     },
   },

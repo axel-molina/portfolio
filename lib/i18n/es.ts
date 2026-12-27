@@ -4,7 +4,7 @@ export const es: Dictionary = {
   meta: {
     title: "Axel Molina · Full Stack Developer",
     description:
-      "Portfolio de Axel Molina, Full Stack Developer con más de cinco años construyendo productos digitales con React, Next.js, TypeScript y .NET, potenciados con IA, skills propias, servidores MCP y orquestación de agentes.",
+      "Axel Molina desarrolla productos web de punta a punta: React, Next.js y TypeScript sobre .NET, más skills propias y servidores MCP. Buenos Aires.",
     keywords: [
       "Axel Molina",
       "Full Stack Developer",
@@ -15,7 +15,7 @@ export const es: Dictionary = {
       "AWS",
       "Inteligencia Artificial",
       "Servidores MCP",
-      "Skills personalizadas",
+      "Skills propias",
       "Orquestación de agentes",
       "IDEs agénticos",
       "Portfolio 2027",
@@ -32,7 +32,7 @@ export const es: Dictionary = {
     cv: "/cv/Axel-Molina-CV.pdf",
     experienceYears: "5+",
     summary:
-      "Full Stack Developer con más de cinco años creando experiencias digitales con React, Next.js, TypeScript y .NET, potenciadas con IA, skills propias, servidores MCP y orquestación de agentes.",
+      "Full Stack Developer con más de cinco años creando productos digitales con React, Next.js, TypeScript y .NET. Creo skills propias, conecto servidores MCP y orquesto agentes.",
   },
   navigation: [
     { href: "#sobre-mi", label: "Sobre mí" },
@@ -51,10 +51,10 @@ export const es: Dictionary = {
   ],
   about: {
     eyebrow: "Sobre mí",
-    titleBefore: "Convierto ideas en ",
-    titleHighlight: "productos digitales",
-    titleAfter: " sólidos.",
-    body: "Soy un Full Stack Developer con base en e-commerce y una pasión por crear experiencias seamless. Trabajo con React, Next.js y TypeScript sobre backends .NET/C# y SQL Server, integrando servicios AWS, testing y CI/CD. Combino ingeniería de producto con IA agéntica: creo skills propias, conecto servidores MCP y orquesto agentes para optimizar flujos de trabajo.",
+    titleBefore: "Full stack con ",
+    titleHighlight: ".NET y React",
+    titleAfter: ", con las herramientas de IA integradas.",
+    body: "Soy Full Stack Developer con base en e-commerce. Trabajo con React, Next.js y TypeScript sobre backends .NET/C# y SQL Server, integrando servicios AWS, testing y CI/CD. Combino ingeniería de producto con IA agéntica: creo skills propias, conecto servidores MCP y orquesto agentes para optimizar flujos de trabajo.",
     tags: ["React", "Next.js", "TypeScript", ".NET", "AWS", "Skills propias", "MCP", "Orquestación de agentes"],
     stats: {
       experience: "Experiencia",
@@ -102,7 +102,7 @@ export const es: Dictionary = {
       title: "AprendeGuitarra",
       categories: ["Full Stack", "E-learning"],
       summary:
-        "Plataforma interactiva de aprendizaje musical con currícula progresiva, tablaturas y evaluación de habilidades.",
+        "Plataforma interactiva de aprendizaje musical con un plan de estudios por niveles, tablaturas y evaluación de habilidades.",
       tech: ["Next.js", "AlphaTab", "SEO técnico"],
       cover: {
         src: "/projects/aprendeguitarra.png",
@@ -189,7 +189,7 @@ export const es: Dictionary = {
     {
       key: "quality",
       title: "Testing y calidad",
-      items: ["Vitest", "React Testing Library", "Performance", "SEO técnico", "UI/UX"],
+      items: ["Vitest", "React Testing Library", "Rendimiento", "SEO técnico", "UI/UX"],
     },
     {
       key: "ai",
@@ -202,7 +202,7 @@ export const es: Dictionary = {
         "OpenCode",
         "Google Gemini",
         "NotebookLM",
-        "Skills personalizadas",
+        "Skills propias",
         "Servidores MCP",
         "Orquestación de agentes",
         "IDEs agénticos",
@@ -224,7 +224,7 @@ export const es: Dictionary = {
       period: "nov 2022 · actual",
       current: true,
       highlights: [
-        "Plataforma de gestión y e-commerce de vehículos con foco en estabilidad y escalabilidad.",
+        "Plataforma de gestión de vehículos y e-commerce para el mercado automotor: fichas de vehículos, órdenes de compra y herramientas internas.",
         "Migración de módulos core a React, TypeScript y .NET con SQL Server; APIs REST con Entity Framework Core.",
         "Integración de AWS S3, Amplify, Cognito, CodeCommit y CodeArtifact; testing con Vitest y React Testing Library en equipos Scrum.",
       ],
@@ -245,7 +245,7 @@ export const es: Dictionary = {
       role: "Operador E-commerce",
       period: "ene 2022 · mar 2022",
       highlights: [
-        "Administración de tienda online, catálogo, SEO y análisis con Google Analytics y SEMrush.",
+        "Administré la tienda online: catálogo, SEO y análisis con Google Analytics y SEMrush.",
         "Priorización del backlog junto al equipo de desarrollo.",
       ],
     },
@@ -256,17 +256,17 @@ export const es: Dictionary = {
       period: "ene 2021 · dic 2021",
       highlights: [
         "Landing pages responsivas con HTML, CSS, JavaScript, React, Bootstrap y Tailwind CSS.",
-        "Propuesta y ejecución de rediseños para mejorar la experiencia de usuario.",
+        "Rediseñé sitios para mejorar la experiencia de uso.",
       ],
     },
   ],
   aiWorkflow: {
-    eyebrow: "AI workflow",
+    eyebrow: "Flujo con IA",
     titleBefore: "La IA multiplica la ejecución; el ",
     titleHighlight: "criterio",
     titleAfter: " mantiene el control.",
     subtitle:
-      "Un flujo de siete etapas donde la IA acelera y la ingeniería decide, potenciado con IDEs agénticos, skills propias, servidores MCP y orquestación de agentes. Herramientas verificadas en producción:",
+      "Un flujo de siete etapas en el que la IA acelera y la ingeniería decide, con IDEs agénticos, skills propias, servidores MCP y orquestación de agentes. Herramientas con las que entrego:",
     tools: [
       "GitHub Copilot",
       "Cursor",
@@ -278,12 +278,12 @@ export const es: Dictionary = {
       "GitHub Actions",
     ],
     capabilityTags: ["Skills propias", "Servidores MCP", "Orquestación de agentes", "IDEs agénticos"],
-    capabilitiesEyebrow: "Agentic engineering",
+    capabilitiesEyebrow: "Ingeniería agéntica",
     capabilitiesTitleBefore: "Skills propias, servidores ",
     capabilitiesTitleHighlight: "MCP",
     capabilitiesTitleAfter: " y orquestación de agentes.",
     capabilitiesSubtitle:
-      "No uso IA solo como autocompletado: diseño herramientas y flujos para que los agentes trabajen con contexto, estándares y controles.",
+      "Diseño las herramientas y los flujos en los que corren los agentes, con el contexto y los estándares del proyecto.",
     stages: [
       {
         number: 1,
@@ -325,7 +325,7 @@ export const es: Dictionary = {
     ],
     caseTitle: "Entrega automatizada en DiscNativePro",
     caseBody:
-      "Builds para Linux y Windows con GitHub Actions, publicación de releases y autoactualizaciones mediante GitHub Releases. La etapa de entrega, verificada en un producto open source real.",
+      "Builds para Linux y Windows con GitHub Actions, publicación de releases y autoactualizaciones mediante GitHub Releases.",
     avatar: {
       src: "/avatar/axel-anime-programming-cutout.png",
       alt: "Avatar de estilo anime de Axel programando en su escritorio",
@@ -334,7 +334,7 @@ export const es: Dictionary = {
   aiCapabilities: [
     {
       key: "skills",
-      title: "Skills personalizados",
+      title: "Skills propias",
       badge: "Creación de skills",
       featured: true,
       description:
@@ -346,7 +346,7 @@ export const es: Dictionary = {
       badge: "Integración MCP",
       featured: true,
       description:
-        "Conecto los agentes con repositorios, documentación, herramientas y datos a través de servidores MCP, reduciendo copiar/pegar y manteniendo el control del flujo.",
+        "Conecto los agentes con repositorios, documentación, herramientas y datos mediante servidores MCP.",
     },
     {
       key: "orchestration",
@@ -359,14 +359,14 @@ export const es: Dictionary = {
       key: "ides",
       title: "IDEs agénticos",
       description:
-        "Trabajo con IDEs agénticos, contexto persistente y memoria de proyecto para iterar más rápido sin perder trazabilidad.",
+        "Trabajo con IDEs agénticos, contexto persistente y memoria de proyecto.",
     },
     {
       key: "resources",
       title: "Generación de recursos",
       badge: "Assets con IA",
       description:
-        "Genero y evalúo assets, prototipos y recursos visuales con IA antes de integrarlos al producto.",
+        "Genero y evalúo prototipos y assets visuales con IA antes de integrarlos al producto.",
     },
     {
       key: "automation",
@@ -431,18 +431,18 @@ export const es: Dictionary = {
       roles: [
         ["Full Stack", "Developer"],
         ["IA agéntica", "Skills · MCP"],
-        ["Problem", "Solver"],
+        ["E-commerce", "a producción"],
       ],
       ctaProjects: "Ver proyectos",
       ctaCv: "Descargar CV",
-      scroll: "Scroll para explorar",
+      scroll: "Seguí bajando",
     },
     projects: {
-      eyebrow: "Work",
+      eyebrow: "Trabajo",
       titleBefore: "Proyectos ",
       titleHighlight: "seleccionados",
       titleAfter: "",
-      sub: "Producto real, código abierto y demos en vivo. Cada tarjeta enlaza al proyecto funcionando o a su repositorio.",
+      sub: "Productos en producción, código abierto y demos en vivo. Cada tarjeta enlaza al proyecto funcionando o a su repositorio.",
       featured: "Destacado",
     },
     skills: {
@@ -454,20 +454,20 @@ export const es: Dictionary = {
     },
     experience: {
       eyebrow: "Trayectoria",
-      titleBefore: "Experiencia ",
-      titleHighlight: "profesional",
-      titleAfter: "",
+      titleBefore: "Qué construí en ",
+      titleHighlight: "cuatro equipos",
+      titleAfter: ".",
       now: "Actual",
     },
     formation: {
       eyebrow: "Formación",
-      titleBefore: "Certificaciones y ",
-      titleHighlight: "educación",
-      titleAfter: "",
+      titleBefore: "Dos certificados y una ",
+      titleHighlight: "tecnicatura",
+      titleAfter: " en curso.",
     },
     contact: {
       eyebrow: "Contacto",
-      sub: "Disponible para oportunidades full stack y proyectos con IA aplicada. Respondido desde Buenos Aires.",
+      sub: "Disponible para oportunidades full stack y proyectos con IA aplicada. Te respondo desde Buenos Aires.",
       labels: { email: "Email", linkedin: "LinkedIn", github: "GitHub", location: "Ubicación" },
       values: { linkedin: "/in/axelmolina-dev", github: "@axel-molina", location: "Buenos Aires, Argentina" },
       subjectPrefix: "Portfolio: contacto de",
@@ -484,14 +484,14 @@ export const es: Dictionary = {
       },
       submit: "Enviar mensaje",
       sending: "Enviando…",
-      note: "Tus mensajes me llegan directo al inbox. También podés escribirme a {email}.",
+      note: "Tus mensajes me llegan directo al correo. También podés escribirme a {email}.",
     },
     toast: {
       emailCopied: "Email copiado: {email}",
       copyFallback: "Copiá manualmente: {email}",
       fillAll: "Completá nombre, email y mensaje.",
       badEmail: "Revisá el formato del email.",
-      sent: "Mensaje enviado. Te respondo a la brevedad.",
+      sent: "Mensaje enviado. Te respondo por email.",
       sendError: "No se pudo enviar. Escribime a {email}.",
     },
   },
