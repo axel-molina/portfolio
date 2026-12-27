@@ -43,7 +43,7 @@ export function About() {
       ),
     },
     { Icon: Code2, label: dict.about.stats.projects, value: <CountUp value={5} /> },
-    { Icon: Award, label: dict.about.stats.certifications, value: <CountUp value={2} /> },
+    { Icon: Award, label: dict.about.stats.certifications, value: <CountUp value={4} /> },
     { Icon: MapPin, label: dict.about.stats.basedIn, value: dict.about.stats.location, compact: true },
   ];
 

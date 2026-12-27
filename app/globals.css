@@ -1608,6 +1608,20 @@ section::before {
   align-self: flex-start;
 }
 
+.form-card .credential {
+  font-size: 12px;
+  color: var(--amber);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-sm);
+  padding: 6px 10px;
+  align-self: flex-start;
+  transition: border-color 0.2s;
+}
+
+.form-card .credential:hover {
+  border-color: var(--ember);
+}
+
 .langs {
   display: flex;
   gap: 12px;

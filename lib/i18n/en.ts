@@ -380,8 +380,32 @@ export const en: Dictionary = {
       key: "google-ai",
       title: "Google AI Professional Certificate",
       meta: "Google / Coursera · 2026",
-      description: "Professional certificate in applied artificial intelligence.",
-      pending: "Credential to be published",
+      description:
+        "Applied AI professional certificate made up of six courses: app building, data analysis, content creation, writing, research and brainstorming.",
+      credential: {
+        label: "View credential",
+        href: "https://www.coursera.org/account/accomplishments/professional-cert/certificate/NSQEQM07YTLP",
+      },
+    },
+    {
+      key: "ai-fundamentals",
+      title: "AI Fundamentals",
+      meta: "Google · Jun 2026",
+      description: "Google fundamentals course on artificial intelligence.",
+      credential: {
+        label: "View credential",
+        href: "https://www.coursera.org/account/accomplishments/records/0RBE22HK2DU1",
+      },
+    },
+    {
+      key: "ml-educacionit",
+      title: "Machine Learning",
+      meta: "EducacionIT · Dec 2023",
+      description: "Applied machine learning with Pandas and scikit-learn.",
+      credential: {
+        label: "View credential",
+        href: "https://www.educacionit.com/perfil/ivan-molina-369134/certificado/68646",
+      },
     },
     {
       key: "scrum",
@@ -461,7 +485,7 @@ export const en: Dictionary = {
     },
     formation: {
       eyebrow: "Education",
-      titleBefore: "Two certificates and a ",
+      titleBefore: "Four certifications and a ",
       titleHighlight: "degree",
       titleAfter: " in progress.",
     },

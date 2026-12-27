@@ -1,12 +1,14 @@
 "use client";
 
 import { motion } from "motion/react";
-import { Award, GraduationCap, Users } from "lucide-react";
+import { Award, BrainCircuit, GraduationCap, Sparkles, Users } from "lucide-react";
 import { useI18n } from "@/components/i18n";
 import { useHoverLift, useReveal } from "@/lib/use-reveal";
 
 const icons = {
   "google-ai": Award,
+  "ai-fundamentals": Sparkles,
+  "ml-educacionit": BrainCircuit,
   scrum: Users,
   unq: GraduationCap,
 };
@@ -49,6 +51,16 @@ export function Formation() {
                 <span className="meta">{card.meta}</span>
                 <p>{card.description}</p>
                 {card.pending ? <span className="pending-note">{card.pending}</span> : null}
+                {card.credential ? (
+                  <a
+                    className="credential"
+                    href={card.credential.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {card.credential.label}
+                  </a>
+                ) : null}
               </motion.div>
             );
           })}

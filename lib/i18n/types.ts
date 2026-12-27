@@ -45,11 +45,12 @@ export type AiCapability = {
 };
 
 export type FormationCard = {
-  key: "google-ai" | "scrum" | "unq";
+  key: "google-ai" | "ai-fundamentals" | "ml-educacionit" | "scrum" | "unq";
   title: string;
   meta: string;
   description: string;
   pending?: string;
+  credential?: { label: string; href: string };
 };
 
 export type Language = { name: string; level: string };
