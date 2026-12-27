@@ -417,7 +417,7 @@ export const es: Dictionary = {
     {
       key: "unq",
       title: "Tecnicatura en Programación",
-      meta: "Universidad Nacional de Quilmes · 2020–2023",
+      meta: "Universidad Nacional de Quilmes · 2020–",
       description: "Tecnicatura Universitaria en Programación Informática, cursada.",
     },
   ],

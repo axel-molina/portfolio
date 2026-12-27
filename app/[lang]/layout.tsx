@@ -49,6 +49,7 @@ export async function generateMetadata({ params }: LangParams): Promise<Metadata
   const dict = getDictionary(locale);
 
   return {
+    metadataBase: new URL("https://axel-molina.netlify.app"),
     title: dict.meta.title,
     description: dict.meta.description,
     applicationName: "Axel Molina · Portfolio 2027",
@@ -60,11 +61,22 @@ export async function generateMetadata({ params }: LangParams): Promise<Metadata
       type: "website",
       locale: locale === "es" ? "es_AR" : "en_US",
       siteName: "Axel Molina",
+      images: [
+        {
+          url: `/og/og-${locale}.png`,
+          width: 1200,
+          height: 630,
+          alt: locale === "es"
+            ? "Axel Molina, Desarrollador Full Stack: React, Next.js, TypeScript, .NET y AWS"
+            : "Axel Molina, Full Stack Developer: React, Next.js, TypeScript, .NET and AWS",
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
       title: dict.meta.title,
       description: dict.meta.description,
+      images: [`/og/og-${locale}.png`],
     },
     robots: { index: true, follow: true },
   };

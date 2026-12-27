@@ -417,7 +417,7 @@ export const en: Dictionary = {
     {
       key: "unq",
       title: "Programming Degree",
-      meta: "National University of Quilmes · 2020–2023",
+      meta: "National University of Quilmes · 2020–",
       description: "University Technical Degree in Computer Programming, in progress.",
     },
   ],
